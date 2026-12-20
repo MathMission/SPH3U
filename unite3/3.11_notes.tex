@@ -11,9 +11,9 @@ Après $n$ demi-vies, il reste :
 $N_0$ : quantité initiale (masse, nombre de noyaux ou activité) \quad $N$ : quantité restante
 \end{aretenir}
 
-\graphe{width=0.66\linewidth,height=5cm,xmin=0,xmax=4.4,ymin=0,ymax=110,xtick={0,1,2,3,4},ytick={0,12.5,25,50,100},xlabel={nombre de demi-vies},ylabel={\% restant}}{%
+\graphe{width=0.66\linewidth,height=5cm,xmin=0,xmax=4.4,ymin=0,xtick={0,1,2,3,4},ytick={0,12.5,25,50,100},xlabel={$n$ (demi-vies)},ylabel={\% restant},ymax=120}{%
 \addplot[trace,domain=0:4.2,samples=60] {100*0.5^x};
-\foreach \n/\p in {1/50,2/25,3/12.5} {\addplot[encre!50,dashed] coordinates {(\n,0)(\n,\p)(0,\p)};}}
+\addplot[encre!50,dashed] coordinates {(1,0)(1,50)(0,50)}; \addplot[encre!50,dashed] coordinates {(2,0)(2,25)(0,25)}; \addplot[encre!50,dashed] coordinates {(3,0)(3,12.5)(0,12.5)};}
 
 \begin{exemple}[L'iode-131]
 L'iode-131, utilisé en médecine, a une demi-vie de $8{,}0$ jours. Il reste combien d'un échantillon de $80$ mg après $24$ jours ?
