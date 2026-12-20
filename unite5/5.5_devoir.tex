@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{5.5}\titrelecon{Les circuits en parallèle}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Calcule la résistance équivalente de trois résistances de $20\ \Omega$ en parallèle.
+\rep{25pt}{$\dfrac1{R_T}=\dfrac3{20}$ : $R_T\approx6{,}7\ \Omega$}
+\end{question}
+
+\begin{question}Analyse le circuit : trouve $R_T$, $I_T$, et le courant dans chaque branche.
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$24$ V] (0,2.4) -- (6,2.4);
+\draw (2,2.4) to[R,l_=$8{,}0\ \Omega$] (2,0); \draw (4,2.4) to[R,l_=$12\ \Omega$] (4,0); \draw (6,2.4) to[R,l_=$24\ \Omega$] (6,0);
+\draw (0,0)--(6,0);
+\end{circuitikz}
+\end{center}
+\rep{45pt}{$\dfrac1{R_T}=\dfrac18+\dfrac1{12}+\dfrac1{24}=\dfrac6{24}$ : $R_T=4{,}0\ \Omega$ \qquad $I_T=6{,}0$ A\par
+$I_1=3{,}0$ A \quad $I_2=2{,}0$ A \quad $I_3=1{,}0$ A}
+\end{question}
+
+\begin{question}Un grille-pain de $700$ W ($I=5{,}8$ A) et une bouilloire ($I=9{,}2$ A) sont branchés en parallèle sur un même circuit de $120$ V. Quel courant total circule dans le circuit ? Le fusible de $15$ A tiendra-t-il ?
+\rep{35pt}{$I_T=5{,}8+9{,}2=15{,}0$ A : le fusible est à la limite ; ajouter un autre appareil le ferait sauter.}
+\end{question}
+
+\begin{question}Deux ampoules en parallèle sur $120$ V sont traversées par $0{,}50$ A et $0{,}25$ A. Trouve la résistance de chaque ampoule et la résistance équivalente.
+\rep{35pt}{$R_1=240\ \Omega$ ; $R_2=480\ \Omega$ ; $R_T=\dfrac{120}{0{,}75}=160\ \Omega$}
+\end{question}
+
+\begin{question}Pourquoi ajouter des branches à un circuit en parallèle augmente-t-il le courant total fourni par la source ?
+\rep{35pt}{Chaque branche ajoute un chemin pour le courant : la résistance équivalente diminue, donc le courant total ($I=\Delta V/R_T$) augmente.}
+\end{question}
+
+\begin{reponses}
+\item $6{,}7\ \Omega$
+\item $4{,}0\ \Omega$ ; $6{,}0$ A ; $3{,}0$ ; $2{,}0$ ; $1{,}0$ A
+\item $15{,}0$ A ; à la limite
+\item $240\ \Omega$ ; $480\ \Omega$ ; $160\ \Omega$
+\item $R_T$ diminue
+\end{reponses}
+\end{document}

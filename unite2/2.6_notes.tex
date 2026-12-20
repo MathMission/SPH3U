@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{2.6}\titrelecon{Les lois de Newton et le mouvement}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}[Le pont entre les forces et le mouvement]
+L'accélération relie la \textbf{dynamique} (les forces) à la \textbf{cinématique} (le mouvement) :\par\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,node distance=0.4cm]
+\node[draw=sarcelle,rounded corners,thick,inner sep=6pt,align=center,font=\small] (f) {Forces\\ $\vec F_{net}=m\vec a$};
+\node[draw=reponse,rounded corners,thick,inner sep=6pt,font=\small,right=1.3cm of f] (a) {$\vec a$};
+\node[draw=sarcelle,rounded corners,thick,inner sep=6pt,align=center,font=\small,right=1.3cm of a] (k) {Mouvement\\ équations du MUA};
+\draw[<->,thick] (f)--(a); \draw[<->,thick] (a)--(k);
+\end{tikzpicture}
+\end{center}
+On calcule $\vec a$ d'un côté, puis on l'utilise de l'autre.
+\end{aretenir}
+
+\begin{exemple}[Des forces vers le mouvement]
+Une voiture de $1050$ kg roule à $90$ km/h. La conductrice freine : la force de frottement est de $8400$ N.\par
+a) Quelle est l'accélération ? \quad b) Combien de temps faut-il pour s'arrêter ? \quad c) Quelle distance la voiture parcourt-elle ?
+\rep{70pt}{a) $a=\dfrac{-8400}{1050}=-8{,}0$ m/s$^2$ : $8{,}0$ m/s$^2$ [arrière]\par
+b) $v_1=25$ m/s : $\Delta t=\dfrac{0-25}{-8{,}0}\approx3{,}1$ s \quad c) $\Delta d=\dfrac{0-25^2}{2(-8{,}0)}\approx39$ m [avant]}
+\end{exemple}
+
+\begin{exemple}[Une pierre qui coule]
+Un nageur lâche sous l'eau une pierre de $20{,}0$ kg. La poussée et la résistance de l'eau totalisent $150$ N [haut]. Combien de temps faut-il à la pierre pour descendre de $1{,}0$ m ?
+\rep{60pt}{[bas] positif : $F_{net}=20{,}0(9{,}80)-150=46$ N \qquad $a=\dfrac{46}{20{,}0}=2{,}3$ m/s$^2$\par
+$\Delta d=\tfrac12a(\Delta t)^2$ : \ $\Delta t=\sqrt{\dfrac{2(1{,}0)}{2{,}3}}\approx0{,}93$ s}
+\end{exemple}
+
+\begin{exemple}[Du mouvement vers les forces]
+Un camion de $2000$ kg roulant à $15$ m/s s'arrête sur une distance de $30$ m. Quelle force de freinage moyenne s'exerce sur lui ?
+\rep{45pt}{$a=\dfrac{0-15^2}{2(30)}=-3{,}75$ m/s$^2$ \qquad $F_{net}=ma=2000(-3{,}75)=-7{,}5\times10^3$ N : $7{,}5\times10^3$ N [arrière]}
+\end{exemple}
+
+\begin{exemple}[Un ascenseur]
+Un ascenseur de $600$ kg accélère vers le haut à $1{,}5$ m/s$^2$. Quelle est la tension dans le câble ?
+\rep{45pt}{[haut] positif : $F_T-F_g=ma$ \ $\Rightarrow$ \ $F_T=m(g+a)=600(9{,}80+1{,}5)\approx6{,}8\times10^3$ N [haut]}
+\end{exemple}
+
+\end{document}

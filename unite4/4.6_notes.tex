@@ -1,0 +1,49 @@
+\documentclass{mmebernatchez}
+\lecon{4.6}\titrelecon{La résonance dans les colonnes d'air}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}
+Dans un tuyau, le son forme des ondes stationnaires. L'air ne peut pas bouger contre une extrémité \textbf{fermée} : il y a un \textbf{nœud}. À une extrémité \textbf{ouverte}, l'air vibre au maximum : il y a un \textbf{ventre}.
+\end{aretenir}
+
+\partie{A}{La colonne d'air fermée à une extrémité}
+
+\begin{center}
+\begin{tikzpicture}[x=0.55cm,y=0.55cm]
+\foreach \k/\lab in {1/{$L_1=\frac14\lambda$},3/{$L_2=\frac34\lambda$},5/{$L_3=\frac54\lambda$}}{
+\begin{scope}[xshift={(\k-1)*3.4cm}]
+\draw[encre,thick] (0,1.3)--(6,1.3) (0,-1.3)--(6,-1.3); \draw[encre,line width=2.5pt] (6,1.3)--(6,-1.3);
+\foreach \s in {1,-1} \draw[bleu,line width=1.1pt,domain=0:6,samples=80] plot (\x,{\s*1.1*cos(\k*15*\x)});
+\node[font=\small] at (3,-2.1) {\lab};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+
+\begin{aretenir}
+Longueurs de résonance (fermé-ouvert) : \qquad $L=\dfrac{\lambda}{4},\ \dfrac{3\lambda}{4},\ \dfrac{5\lambda}{4},\dots$\par
+Deux longueurs de résonance successives sont séparées de $\dfrac{\lambda}{2}$. \ Les longueurs sont dans le rapport $1:3:5$.
+\end{aretenir}
+
+\begin{exemple}[Les longueurs suivantes]
+La première longueur de résonance d'une colonne d'air fermée est de $30$ cm. Quelles sont les deux suivantes ?
+\rep{30pt}{$L_2=3L_1=90$ cm \qquad $L_3=5L_1=150$ cm}
+\end{exemple}
+
+\begin{exemple}[Le diapason]
+Quelle est la plus courte colonne d'air fermée qui résonne à $440$ Hz si le son voyage à $352$ m/s ?
+\rep{35pt}{$\lambda=\dfrac{352}{440}=0{,}800$ m \qquad $L_1=\dfrac{\lambda}4=0{,}200$ m $=20{,}0$ cm}
+\end{exemple}
+
+\partie{B}{La colonne d'air ouverte aux deux extrémités}
+
+\begin{aretenir}
+Un ventre à chaque extrémité. Longueurs de résonance : \qquad $L=\dfrac{\lambda}{2},\ \lambda,\ \dfrac{3\lambda}{2},\dots$ \quad (rapport $1:2:3$)\par
+Instruments : flûte et tuyaux d'orgue (ouverts) ; clarinette (se comporte comme un tuyau fermé).
+\end{aretenir}
+
+\begin{exemple}[Un tuyau d'orgue]
+Un tuyau d'orgue ouvert résonne à sa première longueur de résonance à $128$ Hz ($v=346$ m/s). Quelle est sa longueur ?
+\rep{30pt}{$\lambda=\dfrac{346}{128}=2{,}70$ m \qquad $L=\dfrac{\lambda}2\approx1{,}35$ m}
+\end{exemple}
+
+\end{document}

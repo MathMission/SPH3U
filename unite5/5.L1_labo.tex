@@ -1,0 +1,88 @@
+\documentclass{mmebernatchez}
+\lecon{5.L1}\titrelecon{Les circuits en série et en parallèle}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Vérifier expérimentalement les lois du courant et de la tension dans un circuit en série et dans un circuit en parallèle.
+
+\rubrique{Matériel}
+Source de $10$ V (bloc d'alimentation), résistances de $200\ \Omega$ et de $100\ \Omega$, interrupteur, ampèremètre, voltmètre (ou multimètres), fils.
+
+\begin{securite}
+Ouvre l'interrupteur avant de modifier le circuit. Branche l'ampèremètre \textbf{en série} seulement : branché en parallèle, il peut être endommagé.
+\end{securite}
+
+\partie{1}{Circuit en série}
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$10$ V] (0,2.6) to[R,l={$R_1=200\ \Omega$}] (3.5,2.6) to[R,l={$R_2=100\ \Omega$}] (3.5,0) -- (0,0);
+\node[font=\small] at (1.75,-0.35) {A, B, C : positions de l'ampèremètre};
+\end{circuitikz}
+\end{center}
+\begin{enumerate}
+\item Monte le circuit. Mesure le courant à trois endroits : avant $R_1$ (A), entre $R_1$ et $R_2$ (B), après $R_2$ (C).
+\item Mesure la tension aux bornes de $R_1$, puis de $R_2$.
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|}\hline
+\rowcolor{papier}$I_A$ (mA) & $I_B$ (mA) & $I_C$ (mA) & $\Delta V_1$ (V) & $\Delta V_2$ (V)\\\hline
+\cel{33,1} & \cel{33,2} & \cel{33,1} & \cel{6,62} & \cel{3,33}\\\hline
+\end{tabular}\end{center}
+
+\begin{question}Compare les courants en A, B et C. Ces résultats concordent-ils avec la théorie ?
+\rep{30pt}{Ils sont égaux (à $0{,}1$ mA près) : dans un circuit en série, le courant est le même partout.}
+\end{question}
+
+\begin{question}Calcule la résistance totale de deux façons ($R_1+R_2$ et $\Delta V_T/I$) et compare.
+\rep{35pt}{$R_1+R_2=300\ \Omega$ \qquad $\dfrac{10}{0{,}0331}\approx302\ \Omega$ : écart de moins de $1\,\%$.}
+\end{question}
+
+\begin{question}Compare les tensions mesurées aux tensions calculées ($\Delta V=IR$). Vérifie la loi des tensions.
+\rep{35pt}{Calculées : $0{,}0333(200)=6{,}67$ V et $3{,}33$ V. Mesurées : $6{,}62$ V et $3{,}33$ V. \ $6{,}62+3{,}33=9{,}95\approx10$ V \checkmark}
+\end{question}
+
+\partie{2}{Circuit en parallèle}
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$10$ V] (0,2.6) -- (4.5,2.6);
+\draw (2.2,2.6) to[R,l_={$R_1=200\ \Omega$}] (2.2,0); \draw (4.5,2.6) to[R,l={$R_2=100\ \Omega$}] (4.5,0);
+\draw (0,0)--(4.5,0);
+\end{circuitikz}
+\end{center}
+\begin{enumerate}
+\item Monte le circuit. Mesure le courant total (près de la source), puis le courant dans chaque branche.
+\item Mesure la tension aux bornes de chaque résistance.
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|}\hline
+\rowcolor{papier}$I_T$ (mA) & $I_1$ (mA) & $I_2$ (mA) & $\Delta V_1$ (V) & $\Delta V_2$ (V)\\\hline
+\cel{149} & \cel{49,8} & \cel{99,5} & \cel{9,96} & \cel{9,96}\\\hline
+\end{tabular}\end{center}
+
+\begin{question}Compare les tensions aux bornes des deux résistances et la tension de la source.
+\rep{25pt}{Elles sont égales ($\approx10$ V) : en parallèle, chaque branche reçoit la tension de la source.}
+\end{question}
+
+\begin{question}Vérifie la loi des courants ($I_T=I_1+I_2$). Calcule la résistance équivalente de deux façons.
+\rep{40pt}{$49{,}8+99{,}5=149{,}3$ mA $\approx149$ mA \checkmark \qquad $\dfrac{1}{R_T}=\dfrac1{200}+\dfrac1{100}$ : $R_T=66{,}7\ \Omega$ ; \ $\dfrac{9{,}96}{0{,}149}\approx66{,}8\ \Omega$}
+\end{question}
+
+\begin{question}Dans quelle branche passe le plus de courant ? Pourquoi ?
+\rep{25pt}{Dans $R_2=100\ \Omega$ : à tension égale, la plus petite résistance laisse passer le plus grand courant ($I=\Delta V/R$).}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Montage sécuritaire et mesures (deux circuits) & /4\\\hline
+Circuit en série : questions 1 à 3 & /6\\\hline
+Circuit en parallèle : questions 4 à 6 & /6\\\hline
+Présentation (unités, chiffres significatifs) & /2\\\hline
+\textbf{Total} & \textbf{/18}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Protocole de M. Dicaire (séries 1 et 2). Les mesures en rouge sont des valeurs types. Le simulateur PhET « Kit de construction de circuits » permet de faire le même labo à distance.
+\end{noteprof}
+\fi
+\end{document}

@@ -1,0 +1,39 @@
+\documentclass{mmebernatchez}
+\lecon{3.11}\titrelecon{La demi-vie et la datation radioactive}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Le technétium-99m, utilisé en imagerie médicale, a une demi-vie de $6{,}0$ h. Il reste combien d'une dose de $200$ mg après $24$ h ?
+\rep{30pt}{$n=4$ \qquad $N=200\left(\tfrac12\right)^4=12{,}5$ mg}
+\end{question}
+
+\begin{question}Le cobalt-60 a une demi-vie de $5{,}3$ ans. Combien de temps faut-il pour qu'une source de $64$ g n'en contienne plus que $8{,}0$ g ?
+\rep{30pt}{$\dfrac{8{,}0}{64}=\tfrac18=\left(\tfrac12\right)^3$ : $n=3$ \qquad $t=3(5{,}3)\approx16$ ans}
+\end{question}
+
+\begin{question}Un échantillon radioactif a une activité de $1600$ désintégrations par minute. Deux heures plus tard, elle est de $400$ par minute. Quelle est la demi-vie ?
+\rep{30pt}{$\dfrac{400}{1600}=\tfrac14$ : $n=2$ \qquad $t_{1/2}=\dfrac{2{,}0\ \text{h}}{2}=1{,}0$ h}
+\end{question}
+
+\begin{question}Un morceau de bois d'une ancienne habitation contient $12{,}5\,\%$ du carbone-14 du bois vivant. Quel est son âge ?
+\rep{30pt}{$12{,}5\,\%=\left(\tfrac12\right)^3$ : $n=3$ \qquad âge $=3(5730)\approx1{,}7\times10^4$ ans}
+\end{question}
+
+\begin{question}Trace le graphique de la masse restante d'un échantillon de $40$ g de polonium-210 ($t_{1/2}=138$ jours) sur $552$ jours.
+\grillegraphe{width=0.66\linewidth,height=5cm,xmin=0,xmax=600,ymin=0,ymax=44,xtick={0,138,276,414,552},ytick={0,5,...,40},xlabel={$t$ (jours)},ylabel={$m$ (g)}}{%
+\addplot[reponse,thick,domain=0:552,samples=60] {40*0.5^(x/138)};
+\pointrep{(0,40)}\pointrep{(138,20)}\pointrep{(276,10)}\pointrep{(414,5)}\pointrep{(552,2.5)}}
+\end{question}
+
+\begin{question}Pourquoi ne peut-on pas utiliser le carbone-14 pour dater un fossile de dinosaure de $70$ millions d'années ?
+\rep{40pt}{Après environ $50\,000$ ans (près de 9 demi-vies), il reste trop peu de carbone-14 pour le mesurer. On date plutôt les roches volcaniques voisines avec des isotopes à longue demi-vie.}
+\end{question}
+
+\begin{reponses}
+\item $12{,}5$ mg
+\item $16$ ans
+\item $1{,}0$ h
+\item $1{,}7\times10^4$ ans
+\item $40$ ; $20$ ; $10$ ; $5$ ; $2{,}5$ g
+\item Trop peu de C-14
+\end{reponses}
+\end{document}

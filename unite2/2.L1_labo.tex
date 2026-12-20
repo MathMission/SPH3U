@@ -1,0 +1,59 @@
+\documentclass{mmebernatchez}
+\lecon{2.L1}\titrelecon{La force gravitationnelle}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Déterminer la valeur de $g$ en mesurant la force gravitationnelle qui agit sur différentes masses.
+
+\rubrique{Matériel}
+Capteur (sonde) de force et interface, ou dynamomètre ; masses de $10$, $20$, $50$, $100$, $200$, $500$ et $1000$ g.
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Branche la sonde de force et remets-la à zéro.
+\item Suspends chaque masse à la sonde et note la force gravitationnelle (vers le bas ; ignore le signe négatif affiché).
+\item Convertis les masses en kilogrammes. Incertitudes : sonde $\pm0{,}1$ N ; masses $\pm0{,}005$ kg.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$m$ (kg) $\pm0{,}005$ & $0{,}010$ & $0{,}020$ & $0{,}050$ & $0{,}100$ & $0{,}200$ & $0{,}500$ & $1{,}000$\\\hline
+$F_g$ (N) $\pm0{,}1$ & \cel{0,2} & \cel{0,3} & \cel{0,6} & \cel{1,0} & \cel{2,0} & \cel{5,0} & \cel{9,9}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Trace le graphique de la force gravitationnelle (axe des $y$) en fonction de la masse (axe des $x$), avec une droite ajustée.
+\grillegraphe{width=0.66\linewidth,height=5.2cm,xmin=0,xmax=1.1,ymin=0,ymax=11,xtick={0,0.2,...,1},ytick={0,2,...,10},xlabel={$m$ (kg)},ylabel={$F_g$ (N)},xticklabel style={/pgf/number format/fixed}}{%
+\addplot[reponse,thick,domain=0:1.05] {9.82*x};
+\pointrep{(0.01,0.2)}\pointrep{(0.02,0.3)}\pointrep{(0.05,0.6)}\pointrep{(0.1,1.0)}\pointrep{(0.2,2.0)}\pointrep{(0.5,5.0)}\pointrep{(1,9.9)}}
+\end{question}
+
+\begin{question}À l'aide du graphique, trouve la valeur de $g$. Explique ton raisonnement.
+\rep{45pt}{$F_g=mg$ : le graphique est une droite qui passe par l'origine et sa pente est $g$. \ Pente $\approx\dfrac{9{,}9-0}{1{,}000-0}\approx9{,}8$ N/kg (régression : $9{,}82$ N/kg).}
+\end{question}
+
+\begin{question}Calcule le pourcentage d'erreur par rapport à la valeur admise, $9{,}80$ N/kg.
+\rep{30pt}{$\dfrac{9{,}82-9{,}80}{9{,}80}\times100\,\%\approx+0{,}2\,\%$}
+\end{question}
+
+\begin{question}Pourquoi les petites masses ($10$ g, $20$ g) donnent-elles des valeurs de $g$ peu précises si on fait le calcul $F_g/m$ pour chacune ?
+\rep{35pt}{L'incertitude de la sonde ($\pm0{,}1$ N) est grande par rapport à de petites forces : pour $10$ g, $0{,}2\pm0{,}1$ N, soit $50\,\%$ d'incertitude. Le graphique réduit l'effet de ces erreurs.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole, brouillon, but & /2\\\hline
+Tableau & /3\\\hline
+Graphique & /3\\\hline
+Question 2 : explication, points choisis, pente & /6\\\hline
+Pourcentage d'erreur & /2\\\hline
+\textbf{Total} & \textbf{/16}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Données et grille de M. Dicaire. Sans sonde de force, des dynamomètres à ressort ($\pm0{,}05$ N) fonctionnent très bien.
+\end{noteprof}
+\fi
+\end{document}

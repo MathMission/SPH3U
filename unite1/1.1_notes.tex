@@ -1,0 +1,64 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{Scalaires, vecteurs et déplacement}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+La \textbf{cinématique} décrit le mouvement des objets à l'aide d'équations et de graphiques.
+
+\partie{A}{Quantités scalaires et vectorielles}
+
+\begin{aretenir}
+Une \textbf{quantité scalaire} a une grandeur et une unité, mais pas de direction. \quad Ex. : $2{,}0$ m ; $4{,}5$ h ; $800$ kg.\par
+Une \textbf{quantité vectorielle} a une grandeur, une unité \textbf{et une direction}. \quad Ex. : $2{,}0$ m [N] ; $80$ km/h [E].\par
+On note un vecteur avec une flèche : $\vec d$. La direction s'écrit entre crochets : [N], [S], [E], [O], [haut], [bas].
+\end{aretenir}
+
+\begin{exemple}[Classer des quantités]
+Indique si chaque quantité est scalaire (S) ou vectorielle (V), puis nomme la quantité physique mesurée.
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|l|c|l|}\hline
+\rowcolor{papier}Quantité & S ou V & Quantité physique\\\hline
+$16$ ans & \cel{S} & \cel{le temps}\\\hline
+$50$ km/h & \cel{S} & \cel{la vitesse}\\\hline
+$6$ km vers le nord & \cel{V} & \cel{le déplacement}\\\hline
+$2000$ kg/m$^3$ & \cel{S} & \cel{la masse volumique}\\\hline
+$800$ kg & \cel{S} & \cel{la masse}\\\hline
+$20$ m/s vers le sud & \cel{V} & \cel{la vitesse vectorielle}\\\hline
+\end{tabular}\end{center}
+\end{exemple}
+
+\partie{B}{Position, distance et déplacement}
+
+\begin{aretenir}
+\textbf{Origine} : point de référence à partir duquel on décrit le mouvement.\par
+\textbf{Position} $\vec d$ : endroit où se trouve l'objet par rapport à l'origine (vectorielle). Ex. : $\vec d_1=5{,}0$ m [E].\par
+\textbf{Distance} $\Delta d$ : longueur totale du trajet parcouru, peu importe la direction (scalaire).\par
+\textbf{Déplacement} $\Delta\vec d$ : changement de position (vectoriel) : \qquad $\Delta\vec d=\vec d_2-\vec d_1$
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[x=0.42cm]
+\draw[->,encre!70] (-8,0)--(14,0) node[right,font=\small] {[E]};
+\foreach \x in {-6,-4,...,12} {\draw (\x,0.1)--(\x,-0.1) node[below,font=\scriptsize] {\x};}
+\fill[sarcelle] (0,0) circle (2.5pt) node[above,font=\small] {origine};
+\draw[->,bleu,thick] (-5,0.55)--(10,0.55); \node[font=\small,bleu,above] at (2.5,0.6) {$-5{,}0$ m à $+10{,}0$ m};
+\end{tikzpicture}
+\end{center}
+
+\begin{aretenir}[Convention des signes]
+On choisit un sens positif : habituellement l'\textbf{est}, le \textbf{haut} et la \textbf{droite} sont positifs ; l'ouest, le bas et la gauche sont négatifs. Ainsi, $-5{,}0$ m [E] $=5{,}0$ m [O].\par
+Le signe du résultat donne la direction ; on le traduit en mots dans la réponse finale.
+\end{aretenir}
+
+\begin{exemple}[Sans changement de direction]
+Une voiture part de la borne $+3$ km et s'arrête à la borne $-4$ km. Détermine son déplacement et la distance parcourue. Sont-ils égaux ?
+\rep{55pt}{$\Delta\vec d=\vec d_2-\vec d_1=(-4)-(+3)=-7$ km, donc $7$ km [O].\par
+Distance : $7$ km. La grandeur du déplacement égale la distance, car la voiture n'a pas changé de direction.}
+\end{exemple}
+
+\begin{exemple}[Avec changement de direction]
+Un cycliste part de la borne $+6$ km, se rend à la borne $-1$ km, puis poursuit jusqu'à la borne $+10$ km. Détermine son déplacement et la distance parcourue.
+\rep{60pt}{$\Delta\vec d=\vec d_{finale}-\vec d_{initiale}=(+10)-(+6)=+4$ km, donc $4$ km [E].\par
+Distance : $7$ km $+$ $11$ km $=18$ km. Ici, distance $\neq$ déplacement, car le cycliste a changé de direction.}
+\end{exemple}
+
+\end{document}

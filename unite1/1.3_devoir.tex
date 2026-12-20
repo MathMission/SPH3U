@@ -1,0 +1,45 @@
+\documentclass{mmebernatchez}
+\lecon{1.3}\titrelecon{Les graphiques position-temps}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Le graphique représente la course d'un chien le long d'une voie ferrée.
+\graphe{width=0.5\linewidth,height=4.4cm,xmin=0,xmax=6.5,ymin=0,ymax=7,xtick={0,1,...,6},ytick={0,1,...,6},xlabel={$t$ (s)},ylabel={$\vec d$ (m [E])}}{%
+\addplot[trace] coordinates {(0,0)(6,6)};}
+a) Quelle est la position du chien à $4{,}0$ s ? \quad b) Quel est son déplacement entre $2{,}0$ s et $5{,}0$ s ?\par c) Quelle est sa vitesse vectorielle ?
+\rep{40pt}{a) $4{,}0$ m [E] \quad b) $5{,}0-2{,}0=3{,}0$ m [E] \quad c) $\dfrac{3{,}0}{3{,}0}=1{,}0$ m/s [E]}
+\end{question}
+
+\begin{question}Une voiture part de la borne $40$ km [S], au sud d'une ville. Deux heures plus tard, elle atteint la borne $120$ km [N], au nord de la ville. Son mouvement est uniforme.\par
+a) Trace le graphique position-temps ([N] positif). \quad b) Quel est le déplacement de la voiture ?\par
+c) Quelle est sa vitesse vectorielle ? \quad d) À quel moment passe-t-elle par la borne $0$ km (la ville) ?
+\grillegraphe{width=0.55\linewidth,height=5cm,xmin=0,xmax=2.2,ymin=-50,ymax=130,xtick={0,0.5,...,2},ytick={-40,0,40,80,120},xlabel={$t$ (h)},ylabel={$\vec d$ (km [N])}}{%
+\addplot[reponse,thick] coordinates {(0,-40)(2,120)};}
+\rep{45pt}{b) $120-(-40)=160$ km [N] \quad c) $\dfrac{160}{2{,}0}=80$ km/h [N] \quad d) $\Delta t=\dfrac{40}{80}=0{,}50$ h}
+\end{question}
+
+\begin{question}Le graphique montre le trajet d'un camion de livraison dont le chauffeur cherche une adresse le long d'une rue droite.
+\graphe{width=0.72\linewidth,height=5.2cm,xmin=0,xmax=52,ymin=0,ymax=420,xtick={0,5,...,50},ytick={0,50,...,400},xlabel={$t$ (s)},ylabel={$\vec d$ (m [N])},yticklabel style={font=\scriptsize},xticklabel style={font=\scriptsize}}{%
+\addplot[trace] coordinates {(0,0)(10,150)(20,150)(30,100)(40,300)(50,400)};
+\node[font=\small,bleu] at (3,110) {A}; \node[font=\small,bleu] at (15,175) {B}; \node[font=\small,bleu] at (25,150) {C};
+\node[font=\small,bleu] at (33,230) {D}; \node[font=\small,bleu] at (45,375) {E};}
+a) Quelle est la position du camion à $10$ s, $15$ s, $30$ s, $45$ s et $50$ s ?\par
+b) Quelle est la vitesse vectorielle dans chaque segment ?\par
+c) Quel est le déplacement de $0$ à $20$ s ? de $0$ à $30$ s ? de $0$ à $50$ s ?\par
+d) Quelle est la distance parcourue de $0$ à $20$ s ? de $0$ à $30$ s ? de $0$ à $50$ s ?
+\rep{95pt}{a) $150$ m [N] ; $150$ m [N] ; $100$ m [N] ; $350$ m [N] ; $400$ m [N]\par
+b) A : $15$ m/s [N] ; B : $0$ ; C : $5$ m/s [S] ; D : $20$ m/s [N] ; E : $10$ m/s [N]\par
+c) $150$ m [N] ; $100$ m [N] ; $400$ m [N]\par
+d) $150$ m ; $150+50=200$ m ; $200+200+100=500$ m}
+\end{question}
+
+\begin{question}Décris en mots le mouvement représenté par : a) une droite horizontale ; b) une droite à pente négative ; c) une droite plus inclinée qu'une autre.
+\rep{40pt}{a) L'objet est immobile. \ b) L'objet se déplace à vitesse constante dans le sens négatif. \ c) L'objet le plus incliné va plus vite.}
+\end{question}
+
+\begin{reponses}
+\item a) $4{,}0$ m [E] \ b) $3{,}0$ m [E] \ c) $1{,}0$ m/s [E]
+\item b) $160$ km [N] \ c) $80$ km/h [N] \ d) $0{,}50$ h
+\item a) $150$ ; $150$ ; $100$ ; $350$ ; $400$ m [N] \ b) $15$ m/s [N] ; $0$ ; $5$ m/s [S] ; $20$ m/s [N] ; $10$ m/s [N] \ c) $150$ ; $100$ ; $400$ m [N] \ d) $150$ ; $200$ ; $500$ m
+\item Immobile ; recule à vitesse constante ; plus rapide
+\end{reponses}
+\end{document}

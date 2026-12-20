@@ -1,0 +1,57 @@
+\documentclass{mmebernatchez}
+\lecon{2.1}\titrelecon{Les forces et les diagrammes de forces}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La force, une quantité vectorielle}
+
+\begin{aretenir}
+Une \textbf{force} est une poussée ou une traction exercée sur un objet. Elle a une grandeur et une direction : c'est une quantité \textbf{vectorielle}. Son unité est le \textbf{newton} (N) : $1$ N $=1$ kg·m/s$^2$.\par
+Une force peut changer la vitesse d'un objet (le faire partir, l'arrêter, le faire accélérer ou tourner) ou le déformer.
+\end{aretenir}
+
+\begin{aretenir}[Les forces courantes]
+\begin{tabular}{@{}p{0.27\linewidth}p{0.68\linewidth}@{}}
+\textbf{Gravité} $\vec F_g$ & attraction de la Terre, toujours vers le bas : $F_g=mg$, où $g=9{,}80$ N/kg\\
+\textbf{Normale} $\vec F_N$ & force d'une surface sur un objet, perpendiculaire à la surface\\
+\textbf{Frottement} $\vec F_f$ & s'oppose au glissement, parallèle à la surface\\
+\textbf{Tension} $\vec F_T$ & force exercée par une corde ou un câble tendu\\
+\textbf{Appliquée} $\vec F_{app}$ & poussée ou traction exercée par une personne ou un objet\\
+\textbf{Résistance de l'air} $\vec F_{air}$ & frottement de l'air, opposé au mouvement\\
+\end{tabular}
+\end{aretenir}
+
+\partie{B}{Le diagramme de forces}
+
+\begin{aretenir}
+Un \textbf{diagramme de forces} (diagramme du corps libre) représente l'objet par un point ou une boîte et toutes les forces qui agissent \textbf{sur lui} par des flèches qui partent de l'objet. La longueur des flèches est proportionnelle à la grandeur des forces.
+\end{aretenir}
+
+\begin{exemple}[Une boîte tirée sur le plancher]
+Une boîte de $12$ kg est tirée vers la droite par une corde horizontale. Le plancher exerce un frottement. Trace le diagramme de forces et calcule la force gravitationnelle.
+\rep{110pt}{\begin{tikzpicture}[>=Stealth,baseline=(b.center)]
+\node[draw=reponse,thick,minimum size=0.8cm] (b) at (0,0) {};
+\draw[->,reponse,thick] (b.south)--++(0,-1) node[right,font=\small] {$\vec F_g$};
+\draw[->,reponse,thick] (b.north)--++(0,1) node[right,font=\small] {$\vec F_N$};
+\draw[->,reponse,thick] (b.east)--++(1.4,0) node[right,font=\small] {$\vec F_T$};
+\draw[->,reponse,thick] (b.west)--++(-0.9,0) node[left,font=\small] {$\vec F_f$};
+\end{tikzpicture}\qquad $F_g=mg=12(9{,}80)\approx118$ N [bas]}
+\end{exemple}
+
+\partie{C}{La force nette (résultante)}
+
+\begin{aretenir}
+La \textbf{force nette} $\vec F_{net}$ est la somme vectorielle de toutes les forces qui agissent sur l'objet : $\vec F_{net}=\sum\vec F$.\par
+Pour des forces sur une même ligne, on choisit un sens positif et on additionne en tenant compte des signes.
+\end{aretenir}
+
+\begin{exemple}[Un avion]
+Les moteurs d'un avion exercent une poussée de $1400$ N [E] ; la résistance de l'air est de $700$ N [O]. Quelle est la force nette horizontale ?
+\rep{30pt}{[E] positif : $F_{net}=1400-700=+700$ N : $700$ N [E]}
+\end{exemple}
+
+\begin{exemple}[Plusieurs forces verticales]
+Une balle subit en même temps une force de $45$ N [haut], une force de $60$ N [bas] et une force de $80$ N [haut]. Quelle est la force nette ?
+\rep{30pt}{[haut] positif : $F_{net}=45-60+80=+65$ N : $65$ N [haut]}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,67 @@
+\documentclass{mmebernatchez}
+\lecon{4.L2}\titrelecon{La résonance dans une colonne d'air fermée}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Calculer, puis mesurer, les trois premières longueurs de résonance d'une colonne d'air fermée pour un son de $2048$ Hz.
+
+\rubrique{Rappel}
+Colonne fermée à une extrémité : \quad $L_1=\dfrac{\lambda}{4}$ ; \ $L_2=\dfrac{3\lambda}{4}$ ; \ $L_3=\dfrac{5\lambda}{4}$ \qquad $v=343$ m/s à $20\,°$C
+
+\rubrique{Matériel}
+Générateur de son (GLX ou application) réglé à $2048$ Hz, cylindre gradué de $250$ mL (ou tube), règle de $30$ cm, flacon laveur rempli d'eau.
+
+\rubrique{Exercice préparatoire}
+\begin{question}Calcule la longueur d'onde du son et les trois premières longueurs de résonance prévues.
+\rep{40pt}{$\lambda=\dfrac{343}{2048}=0{,}167$ m \qquad $L_1=4{,}19$ cm ; $L_2=12{,}6$ cm ; $L_3=20{,}9$ cm}
+\end{question}
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Verse un peu d'eau dans le cylindre. Règle le générateur à $2048$ Hz, à faible intensité.
+\item Tiens la sortie du son au-dessus de l'ouverture du cylindre et écoute attentivement.
+\item Avec le flacon laveur, fais monter lentement le niveau d'eau. Note la longueur de la colonne d'air (de la surface de l'eau à l'ouverture) chaque fois que le son devient nettement plus fort.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|}\hline
+\rowcolor{papier}Résonance & Longueur théorique (cm) & Longueur mesurée (cm) & \% d'erreur\\\hline
+$L_1$ & \cel{4,19} & \cel{4,6} & \cel{+9,8 \%}\\\hline
+$L_2$ & \cel{12,6} & \cel{12,9} & \cel{+2,7 \%}\\\hline
+$L_3$ & \cel{20,9} & \cel{21,3} & \cel{+1,7 \%}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Pourquoi les longueurs mesurées sont-elles un peu plus longues que les valeurs théoriques ? (Indice : où se trouve le ventre ?)
+\rep{35pt}{Le ventre se forme un peu au-dessus de l'ouverture du tube : la colonne d'air « vibre » sur une longueur légèrement plus grande. L'écart $L_2-L_1=\lambda/2$ n'est pas touché par cet effet.}
+\end{question}
+
+\begin{question}Calcule les quatre premières longueurs de résonance pour un diapason de $512$ Hz : a) dans une colonne fermée ; b) dans une colonne ouverte. Présente les huit réponses dans un tableau.
+\rep{50pt}{$\lambda=0{,}670$ m\par
+a) Fermée : $16{,}7$ ; $50{,}2$ ; $83{,}7$ ; $117$ cm \qquad b) Ouverte : $33{,}5$ ; $67{,}0$ ; $100$ ; $134$ cm}
+\end{question}
+
+\begin{question}La cinquième longueur de résonance d'un tube fermé est de $120$ cm. Quelle est la fréquence du diapason ?
+\rep{35pt}{$L_5=\dfrac{9\lambda}{4}=120$ cm : $\lambda=53{,}3$ cm \qquad $f=\dfrac{343}{0{,}533}\approx643$ Hz}
+\end{question}
+
+\begin{question}La septième longueur de résonance d'un tube ouvert est de $450$ cm. Quelle est la fréquence du diapason ?
+\rep{35pt}{$L_7=\dfrac{7\lambda}{2}=450$ cm : $\lambda=1{,}29$ m \qquad $f=\dfrac{343}{1{,}29}\approx267$ Hz}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Exercice préparatoire & /3\\\hline
+Tableau des résonances (théoriques et mesurées) & /4\\\hline
+Question 1 (explication) & /2\\\hline
+Questions 2 à 4 & /9\\\hline
+\textbf{Total} & \textbf{/18}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Protocole et exercices de M. Dicaire. Les valeurs mesurées en rouge sont typiques (correction d'extrémité d'environ $0{,}4$ cm). Avec un tube plus long et un diapason de $512$ Hz, on peut faire la même expérience dans un grand cylindre gradué.
+\end{noteprof}
+\fi
+\end{document}

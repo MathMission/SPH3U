@@ -1,0 +1,54 @@
+\documentclass{mmebernatchez}
+\lecon{1.8}\titrelecon{Les équations du mouvement uniformément accéléré}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{D'où viennent les équations ?}
+
+\begin{center}
+\begin{tikzpicture}\begin{axis}[mmeb,width=0.5\linewidth,height=4.6cm,xmin=0,xmax=6,ymin=0,ymax=11,xtick=\empty,ytick=\empty,xlabel={$t$},ylabel={$v$}]
+\fill[papier] (axis cs:0,0)--(axis cs:0,3)--(axis cs:5,9)--(axis cs:5,0)--cycle;
+\draw[bleu,line width=1.3pt] (axis cs:0,3)--(axis cs:5,9);
+\draw[dashed,encre!60] (axis cs:0,3)--(axis cs:5,3);
+\node[left,font=\small] at (axis cs:0,3) {$v_1$}; \node[right,font=\small] at (axis cs:5,9) {$v_2$};
+\node[below,font=\small] at (axis cs:2.5,0) {$\Delta t$};
+\node[font=\small] at (axis cs:2.5,1.5) {$v_1\Delta t$}; \node[font=\small] at (axis cs:3.4,4.7) {$\tfrac12a(\Delta t)^2$};
+\end{axis}\end{tikzpicture}
+\end{center}
+\begin{itemize}
+\item La pente est l'accélération : $a=\dfrac{v_2-v_1}{\Delta t}$, \ donc \ $v_2=v_1+a\Delta t$.
+\item L'aire du trapèze est le déplacement : $\Delta d=\dfrac{v_1+v_2}{2}\,\Delta t$.
+\item En séparant le trapèze en un rectangle et un triangle : $\Delta d=v_1\Delta t+\tfrac12 a(\Delta t)^2$.
+\end{itemize}
+
+\begin{aretenir}[Les cinq équations du MUA]
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{@{}lll@{}}
+\eq{1} & $\vec v_2=\vec v_1+\vec a\,\Delta t$ & sans $\Delta\vec d$\\
+\eq{2} & $\Delta\vec d=\dfrac{\vec v_1+\vec v_2}{2}\,\Delta t$ & sans $\vec a$\\
+\eq{3} & $\Delta\vec d=\vec v_1\Delta t+\tfrac12\vec a(\Delta t)^2$ & sans $\vec v_2$\\
+\eq{4} & $\Delta\vec d=\vec v_2\Delta t-\tfrac12\vec a(\Delta t)^2$ & sans $\vec v_1$\\
+\eq{5} & $v_2^2=v_1^2+2a\Delta d$ & sans $\Delta t$\\
+\end{tabular}\par
+\textbf{Méthode :} 1. Choisis le sens positif. \ 2. Liste les données et l'inconnue. \ 3. Choisis l'équation qui \textbf{n'utilise pas} la variable qui manque. \ 4. Résous, puis donne la réponse avec unités et direction.
+\end{aretenir}
+
+\partie{B}{Exemples}
+
+\begin{exemple}[Une fusée]
+En $30{,}0$ s, la vitesse d'une fusée passe de $200$ m/s à $500$ m/s [haut]. Quel est son déplacement ?
+\rep{40pt}{Pas d'accélération : équation \eq{2} : \ $\Delta\vec d=\dfrac{200+500}{2}(30{,}0)=1{,}05\times10^4$ m [haut]}
+\end{exemple}
+
+\begin{exemple}[Un skieur]
+Un skieur commence une descente à $3{,}0$ m/s et accélère à $4{,}0$ m/s$^2$. Combien de temps lui faut-il pour parcourir $65$ m ?
+\rep{60pt}{Pas de $v_2$ : équation \eq{3} : \ $65=3{,}0\,\Delta t+2{,}0(\Delta t)^2$ \ $\Rightarrow$ \ $2{,}0(\Delta t)^2+3{,}0\,\Delta t-65=0$\par
+$\Delta t=\dfrac{-3{,}0+\sqrt{9{,}0+520}}{4{,}0}=5{,}0$ s \quad (on rejette la solution négative)}
+\end{exemple}
+
+\begin{exemple}[Une bretelle d'accès]
+Une voiture doit passer de $50$ km/h à $100$ km/h sur une bretelle d'autoroute. Son accélération maximale est de $3{,}8$ m/s$^2$. Quelle longueur minimale doit avoir la bretelle ?
+\rep{55pt}{$v_1=13{,}9$ m/s ; $v_2=27{,}8$ m/s. \ Pas de temps : équation \eq{5}\par
+$\Delta d=\dfrac{v_2^2-v_1^2}{2a}=\dfrac{27{,}8^2-13{,}9^2}{2(3{,}8)}\approx76$ m}
+\end{exemple}
+
+\end{document}

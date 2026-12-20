@@ -1,0 +1,62 @@
+\documentclass{mmebernatchez}
+\lecon{1.10}\titrelecon{Le déplacement en deux dimensions}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Indiquer une direction}
+
+\begin{aretenir}
+Pour une direction entre deux points cardinaux, on part du premier point et on tourne vers le second :\par
+\quad $[\text{E}\ 30°\ \text{N}]$ : on part de l'est et on tourne de $30°$ vers le nord.\par
+Les vecteurs s'additionnent \textbf{bout à bout} : la queue du 2\textsuperscript{e} vecteur part de la pointe du 1\textsuperscript{er}. La \textbf{résultante} va de la queue du premier à la pointe du dernier : $\Delta\vec d_T=\Delta\vec d_1+\Delta\vec d_2$
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9,>=Stealth]
+\draw[->,encre!50] (0,0)--(1.6,0) node[right,font=\small] {E}; \draw[->,encre!50] (0,0)--(0,1.4) node[above,font=\small] {N};
+\draw[->,bleu,line width=1.4pt] (0,0)--(2.6,1.5); \draw[encre!60] (0.9,0) arc (0:30:0.9); \node[font=\small] at (1.25,0.28) {$30°$};
+\node[font=\small,bleu] at (2.9,1.7) {[E $30°$ N]};
+\begin{scope}[xshift=6cm]
+\draw[->,bleu,line width=1.4pt] (0,0)--(3,0) node[midway,below,font=\small] {$\Delta\vec d_1$};
+\draw[->,bleu,line width=1.4pt] (3,0)--(3,1.8) node[midway,right,font=\small] {$\Delta\vec d_2$};
+\draw[->,reponse!85!black,line width=1.4pt] (0,0)--(3,1.8) node[midway,above left,font=\small] {$\Delta\vec d_T$};
+\draw[encre!60] (0.8,0) arc (0:31:0.8); \node[font=\small] at (1.15,0.25) {$\theta$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\partie{B}{Méthode du diagramme à l'échelle}
+
+\begin{aretenir}
+1. Choisis une échelle (ex. $1$ cm $=10$ km). \ 2. Trace les vecteurs bout à bout avec une règle et un rapporteur.\par
+3. Trace la résultante, mesure sa longueur et son angle, puis convertis avec l'échelle.
+\end{aretenir}
+
+\partie{C}{Méthode trigonométrique (vecteurs perpendiculaires)}
+
+\begin{aretenir}
+Si les deux vecteurs sont perpendiculaires, ils forment un triangle rectangle :\par
+\qquad grandeur : $\Delta d_T=\sqrt{\Delta d_1^2+\Delta d_2^2}$ \qquad direction : $\theta=\tan^{-1}\!\left(\dfrac{\text{côté opposé}}{\text{côté adjacent}}\right)$
+\end{aretenir}
+
+\begin{exemple}[Une randonnée]
+Alice marche $95$ km [E], puis $55$ km [N]. Détermine son déplacement total.
+\rep{55pt}{$\Delta d_T=\sqrt{95^2+55^2}\approx110$ km \qquad $\theta=\tan^{-1}\!\left(\dfrac{55}{95}\right)\approx30°$\par
+$\Delta\vec d_T\approx110$ km [E $30°$ N]}
+\end{exemple}
+
+\partie{D}{Méthode des composantes (cas général)}
+
+\begin{aretenir}
+On décompose chaque vecteur en une composante est-ouest et une composante nord-sud :\par
+\qquad $d_x=d\cos\theta$ \qquad $d_y=d\sin\theta$ \qquad ($\theta$ mesuré à partir de l'axe est-ouest)\par
+On additionne les composantes de chaque axe, puis on combine les deux sommes comme en partie C.
+\end{aretenir}
+
+\begin{exemple}[Deux déplacements non perpendiculaires]
+Un bateau navigue $3{,}0$ km [N], puis $5{,}0$ km [E $30°$ S]. Détermine son déplacement total.
+\rep{80pt}{Composantes ([E] et [N] positifs) : \ $\Delta\vec d_1$ : $(0\,;\,3{,}0)$ \quad $\Delta\vec d_2$ : $(5{,}0\cos30°\,;\,-5{,}0\sin30°)=(4{,}33\,;\,-2{,}50)$\par
+Sommes : $x=4{,}33$ km ; $y=0{,}50$ km \qquad $\Delta d_T=\sqrt{4{,}33^2+0{,}50^2}\approx4{,}4$ km\par
+$\theta=\tan^{-1}\!\left(\dfrac{0{,}50}{4{,}33}\right)\approx6{,}6°$ \qquad $\Delta\vec d_T\approx4{,}4$ km [E $6{,}6°$ N]}
+\end{exemple}
+
+\end{document}

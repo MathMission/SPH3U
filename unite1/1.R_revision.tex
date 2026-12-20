@@ -1,0 +1,54 @@
+\documentclass{mmebernatchez}
+\lecon{1.R}\titrelecon{Révision — La cinématique}\typedoc{Révision}
+\begin{document}
+Utilise $a_g=9{,}80$ m/s$^2$ [bas] et néglige la résistance de l'air.
+
+\begin{question}Distingue, à l'aide d'un exemple : a) distance et déplacement ; b) vitesse moyenne et vitesse vectorielle moyenne.
+\rep{50pt}{a) Un tour de piste de $400$ m : distance $400$ m, déplacement nul. \ b) Pour ce tour en $80$ s : vitesse moyenne $5{,}0$ m/s, vitesse vectorielle moyenne nulle.}
+\end{question}
+
+\begin{question}Un cycliste roule $6{,}0$ km [N] en $15$ min, puis $2{,}0$ km [S] en $5{,}0$ min. Détermine : a) sa vitesse moyenne ; b) sa vitesse vectorielle moyenne (en km/h).
+\rep{40pt}{a) $\dfrac{8{,}0}{0{,}333}=24$ km/h \quad b) $\dfrac{4{,}0\ \text{km [N]}}{0{,}333\ \text{h}}=12$ km/h [N]}
+\end{question}
+
+\begin{question}Le graphique représente le mouvement d'un train sur une voie droite.
+\graphe{width=0.72\linewidth,height=5cm,xmin=0,xmax=75,ymin=0,ymax=34,xtick={0,10,...,70},ytick={0,10,20,30},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s [E])}}{%
+\addplot[trace] coordinates {(0,0)(20,30)(60,30)(70,0)};}
+a) Calcule l'accélération pendant chaque étape. \quad b) Calcule le déplacement total. \quad c) Calcule la vitesse moyenne.
+\rep{65pt}{a) $1{,}5$ m/s$^2$ [E] ; $0$ ; $\dfrac{-30}{10}=3{,}0$ m/s$^2$ [O]\par
+b) $\tfrac12(20)(30)+40(30)+\tfrac12(10)(30)=300+1200+150=1650$ m [E] \quad c) $\dfrac{1650}{70}\approx24$ m/s}
+\end{question}
+
+\begin{question}Esquisse le graphique position-temps qui correspond au graphique de la question 3. Explique la forme de chaque partie.
+\rep{50pt}{$0$–$20$ s : courbe de plus en plus inclinée (accélère) ; $20$–$60$ s : droite (vitesse constante) ; $60$–$70$ s : courbe qui s'aplatit jusqu'à devenir horizontale (ralentit puis s'arrête).}
+\end{question}
+
+\begin{question}Une voiture roule à $90$ km/h et freine avec une accélération de $6{,}0$ m/s$^2$ [arrière]. a) Combien de temps met-elle pour s'arrêter ? b) Quelle distance parcourt-elle en freinant ?
+\rep{45pt}{$v_1=25$ m/s \quad a) $\Delta t=\dfrac{25}{6{,}0}\approx4{,}2$ s \quad b) $\Delta d=\dfrac{25^2}{2(6{,}0)}\approx52$ m}
+\end{question}
+
+\begin{question}Du haut d'une falaise de $25$ m, on lance une pierre vers le haut à $12$ m/s. a) Combien de temps met-elle pour atteindre le pied de la falaise ? b) À quelle vitesse y arrive-t-elle ?
+\rep{60pt}{[haut] positif : $-25=12\,\Delta t-4{,}90(\Delta t)^2$ \ $\Rightarrow$ \ $\Delta t=\dfrac{12+\sqrt{144+490}}{9{,}80}\approx3{,}8$ s\par
+b) $v_2=\sqrt{12^2+2(9{,}80)(25)}\approx25$ m/s [bas]}
+\end{question}
+
+\begin{question}Un livreur marche $400$ m [S], puis $300$ m [E], en $8{,}0$ min. Détermine son déplacement et sa vitesse vectorielle moyenne (en m/s).
+\rep{50pt}{$\Delta d_T=\sqrt{400^2+300^2}=500$ m ; $\theta=\tan^{-1}\!\left(\dfrac{300}{400}\right)\approx37°$ : $500$ m [S $37°$ E]\par
+$\vec v_{moy}=\dfrac{500}{480}\approx1{,}0$ m/s [S $37°$ E]}
+\end{question}
+
+\begin{question}Une bille roule hors d'une table de $0{,}90$ m de haut et touche le sol à $1{,}5$ m du pied de la table. À quelle vitesse a-t-elle quitté la table ?
+\rep{40pt}{$\Delta t=\sqrt{\dfrac{0{,}90}{4{,}90}}\approx0{,}43$ s \qquad $v_x=\dfrac{1{,}5}{0{,}43}\approx3{,}5$ m/s}
+\end{question}
+
+\begin{reponses}
+\item Exemples
+\item a) $24$ km/h \ b) $12$ km/h [N]
+\item a) $1{,}5$ m/s$^2$ [E] ; $0$ ; $3{,}0$ m/s$^2$ [O] \ b) $1650$ m [E] \ c) $24$ m/s
+\item Courbe, droite, courbe
+\item a) $4{,}2$ s \ b) $52$ m
+\item a) $3{,}8$ s \ b) $25$ m/s [bas]
+\item $500$ m [S $37°$ E] ; $1{,}0$ m/s [S $37°$ E]
+\item $3{,}5$ m/s
+\end{reponses}
+\end{document}

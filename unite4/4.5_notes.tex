@@ -1,0 +1,46 @@
+\documentclass{mmebernatchez}
+\lecon{4.5}\titrelecon{L'intensité du son et les décibels}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{L'intensité et la distance}
+
+\begin{aretenir}
+L'\textbf{intensité} $I$ d'un son est la puissance qui traverse une surface de $1$ m$^2$ (W/m$^2$).\par
+En s'éloignant de la source, l'énergie se répartit sur une sphère de plus en plus grande : l'intensité varie selon l'\textbf{inverse du carré de la distance} :
+\[ \frac{I_2}{I_1}=\left(\frac{r_1}{r_2}\right)^2\]
+Si la distance double, l'intensité est divisée par $4$ ; si elle triple, par $9$.
+\end{aretenir}
+
+\begin{exemple}[Un concert rock]
+Un concert produit $2{,}0$ W/m$^2$ à $1{,}0$ m des haut-parleurs. Quelle est l'intensité à $100$ m ?
+\rep{30pt}{$I_2=2{,}0\left(\dfrac{1{,}0}{100}\right)^2=2{,}0\times10^{-4}$ W/m$^2$}
+\end{exemple}
+
+\begin{exemple}[Trouver la distance]
+Un son de $1{,}00$ W/m$^2$ est mesuré à $2{,}0$ m. À quelle distance mesure-t-on $0{,}010$ W/m$^2$ ?
+\rep{35pt}{$\dfrac{0{,}010}{1{,}00}=\left(\dfrac{2{,}0}{r_2}\right)^2$ \ $\Rightarrow$ \ $r_2=2{,}0\sqrt{100}=20$ m}
+\end{exemple}
+
+\partie{B}{Le niveau d'intensité en décibels}
+
+\begin{aretenir}
+L'oreille perçoit une énorme gamme d'intensités ; on utilise donc une échelle logarithmique, le \textbf{décibel} (dB).\par
+Le seuil d'audition est de $0$ dB ($10^{-12}$ W/m$^2$). Chaque augmentation de \textbf{10 dB} multiplie l'intensité par \textbf{10}.\par
+\[ \frac{I_2}{I_1}=10^{\,\Delta\beta/10}\qquad\Delta\beta\ \text{: différence de niveau en dB}\]
+\end{aretenir}
+
+\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|l|c||l|c|}\hline
+\rowcolor{papier}Source & dB & Source & dB\\\hline
+seuil d'audition & $0$ & circulation dense & $80$\\\hline
+chuchotement & $20$ & concert rock & $110$\\\hline
+conversation & $60$ & seuil de la douleur & $120$\\\hline
+\end{tabular}\end{center}
+Une exposition prolongée à plus de $85$ dB peut endommager l'ouïe de façon permanente.
+
+\begin{exemple}[Comparer des sons]
+Combien de fois le seuil de la douleur ($120$ dB) est-il plus intense qu'une conversation ($60$ dB) ?
+\rep{25pt}{$\Delta\beta=60$ dB : \ $10^{60/10}=10^6$ fois}
+\end{exemple}
+
+\end{document}

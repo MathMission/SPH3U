@@ -1,0 +1,31 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{La résistance et la loi d'Ohm}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}
+La \textbf{résistance} $R$ d'un élément mesure à quel point il s'oppose au passage du courant. Elle se mesure en \textbf{ohms} ($\Omega$).\par
+La résistance d'un fil augmente avec sa \textbf{longueur} et sa \textbf{température}, et diminue avec sa \textbf{section} (épaisseur). Elle dépend aussi du matériau (le cuivre conduit mieux que le nichrome).\par
+\textbf{Loi d'Ohm :} pour un élément ohmique, le courant est proportionnel à la tension :
+\[ R=\frac{\Delta V}{I}\qquad\text{ou}\qquad \Delta V=IR\qquad 1\ \Omega=1\ \text{V/A}\]
+\end{aretenir}
+
+\graphe{width=0.55\linewidth,height=4.6cm,xmin=0,xmax=0.55,ymin=0,ymax=13,xtick={0,0.1,...,0.5},ytick={0,2,...,12},xlabel={$I$ (A)},ylabel={$\Delta V$ (V)},xticklabel style={/pgf/number format/fixed}}{%
+\addplot[trace,mark=*,mark options={fill=bleu}] coordinates {(0,0)(0.1,2.4)(0.2,4.8)(0.3,7.2)(0.4,9.6)(0.5,12)};}
+\begin{center}\small Pour un élément ohmique, le graphique $\Delta V$ en fonction de $I$ est une droite ; sa pente est $R$ (ici $24\ \Omega$).\end{center}
+
+\begin{exemple}[Une ampoule]
+Une ampoule branchée sur $120$ V est traversée par un courant de $0{,}80$ A. Quelle est sa résistance ?
+\rep{25pt}{$R=\dfrac{120}{0{,}80}=1{,}5\times10^2\ \Omega$}
+\end{exemple}
+
+\begin{exemple}[Un grille-pain]
+Quelle est la tension aux bornes d'un grille-pain de $13{,}7\ \Omega$ traversé par $8{,}75$ A ?
+\rep{25pt}{$\Delta V=IR=8{,}75(13{,}7)\approx120$ V}
+\end{exemple}
+
+\begin{exemple}[Une plinthe électrique]
+Quel courant traverse une plinthe électrique de $38\ \Omega$ branchée sur $240$ V ?
+\rep{25pt}{$I=\dfrac{240}{38}\approx6{,}3$ A}
+\end{exemple}
+
+\end{document}

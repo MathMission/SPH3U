@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{4.9}\titrelecon{Le nombre de Mach et le mur du son}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{Le nombre de Mach}
+
+\begin{aretenir}
+Le \textbf{nombre de Mach} compare la vitesse d'un objet à la vitesse du son dans l'air qui l'entoure :
+\[ \text{nombre de Mach}=\frac{v_{objet}}{v_{son}}\]
+Mach $<1$ : vitesse subsonique. \quad Mach $=1$ : vitesse du son. \quad Mach $>1$ : vitesse \textbf{supersonique}.
+\end{aretenir}
+
+\begin{exemple}[Des avions]
+Au niveau de la mer, à $0\,°$C ($v_{son}=331$ m/s), calcule le nombre de Mach d'un avion qui vole à : a) $1400$ km/h ; b) $900$ km/h.
+\rep{35pt}{a) $\dfrac{1400/3{,}6}{331}=\dfrac{389}{331}\approx1{,}2$ \qquad b) $\dfrac{250}{331}\approx0{,}76$}
+\end{exemple}
+
+\partie{B}{Le mur du son et le bang supersonique}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\foreach \i in {1,...,5} {\pgfmathsetmacro\r{0.5*\i}\pgfmathsetmacro\cx{-1.0*\i}\draw[bleu,thick] (\cx,0) circle (\r);}
+\fill[reponse!80!black] (0,0) circle (3pt);
+\draw[reponse!80!black,line width=1.3pt] (0,0)--(-5.2,2.7) (0,0)--(-5.2,-2.7);
+\node[font=\small,align=left,right] at (0.3,0.8) {onde de choc\\ (cône de Mach)};
+\end{tikzpicture}
+\end{center}
+
+\begin{aretenir}
+À Mach 1, l'avion rattrape ses propres fronts d'onde : ils s'accumulent devant lui et forment une zone de très haute pression, le \textbf{mur du son}.\par
+Au-delà de Mach 1, les fronts d'onde forment un \textbf{cône} derrière l'avion : l'\textbf{onde de choc}. Quand ce cône balaie le sol, on entend un \textbf{bang supersonique}. L'avion produit ce bang tout au long de son vol supersonique, pas seulement au moment où il franchit Mach 1.\par
+Autres exemples : le claquement d'un fouet (son bout dépasse la vitesse du son), la vague d'étrave d'un bateau rapide.
+\end{aretenir}
+
+\begin{exemple}[Un intercepteur]
+Un avion militaire vole à Mach $2{,}0$ au niveau de la mer à $0\,°$C. Quelle est sa vitesse en km/h ?
+\rep{30pt}{$v=2{,}0(331)=662$ m/s $\approx2{,}4\times10^3$ km/h}
+\end{exemple}
+
+\end{document}

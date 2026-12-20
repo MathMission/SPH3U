@@ -1,0 +1,44 @@
+\documentclass{mmebernatchez}
+\lecon{3.5}\titrelecon{La conservation de l'énergie}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}
+L'\textbf{énergie mécanique} d'un objet est la somme de ses énergies cinétique et potentielle : $E_m=E_c+E_p$.\par
+\textbf{Sans frottement} (ni résistance de l'air), l'énergie mécanique se conserve :
+\[ E_{c1}+E_{p1}=E_{c2}+E_{p2}\qquad\text{ou}\qquad \tfrac12mv_1^2+mgh_1=\tfrac12mv_2^2+mgh_2\]
+\textbf{Avec frottement}, une partie de l'énergie mécanique devient de l'énergie thermique : $E_{m1}=E_{m2}+E_{thermique}$.\par
+L'énergie \textbf{totale} est toujours conservée.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[x=0.8cm,y=0.8cm]
+\draw[encre!50] (-0.5,0)--(10,0);
+\draw[bleu,line width=1.4pt] plot[smooth] coordinates {(0,4)(1.5,2.2)(3,0.4)(4.5,1.6)(6,2.6)(7.5,1.2)(9,0.8)};
+\fill[encre] (0,4) circle (3pt) node[above right,font=\small] {A : $E_p$ max, $E_c=0$};
+\fill[encre] (3,0.4) circle (3pt) node[below,font=\small] {B : $E_p$ min, $E_c$ max};
+\fill[encre] (6,2.6) circle (3pt) node[above,font=\small] {C};
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Un ballon lancé]
+Un ballon de $0{,}50$ kg est lancé vers le haut. À $20$ m du sol, il se déplace à $15$ m/s.\par
+a) Quelle est son énergie cinétique ? b) son énergie potentielle par rapport au sol ? c) Quel travail le lanceur a-t-il effectué ? d) À quelle vitesse le ballon a-t-il quitté le sol ?
+\rep{75pt}{a) $E_c=\tfrac12(0{,}50)(15)^2\approx56$ J \quad b) $E_p=0{,}50(9{,}80)(20)=98$ J\par
+c) $W=E_m=56+98\approx1{,}5\times10^2$ J (toute cette énergie vient du lancer)\par
+d) Au sol, $E_p=0$ : $\tfrac12(0{,}50)v^2=154$ \ $\Rightarrow$ \ $v\approx25$ m/s}
+\end{exemple}
+
+\begin{exemple}[Une motoneige]
+Une motoneige de $300$ kg roule à $16$ m/s au bord d'une petite falaise. Elle atterrit dans un banc de neige $2{,}5$ m plus bas. Avec quelle vitesse atterrit-elle ?
+\rep{55pt}{Référence : le banc de neige. \ $E_{m1}=\tfrac12(300)(16)^2+300(9{,}80)(2{,}5)=38\,400+7350\approx4{,}6\times10^4$ J\par
+$\tfrac12(300)v_2^2=4{,}58\times10^4$ \ $\Rightarrow$ \ $v_2\approx17$ m/s}
+\end{exemple}
+
+\begin{exemple}[Une glissoire avec frottement]
+Un enfant de $30$ kg descend une glissoire de $6{,}0$ m de haut à partir du repos.\par
+a) Quelle serait sa vitesse en bas sans frottement ? \quad b) Si $80\,\%$ de l'énergie potentielle est transformée en chaleur par le frottement, quelle est sa vitesse en bas ?
+\rep{60pt}{a) $mgh=\tfrac12mv^2$ \ $\Rightarrow$ \ $v=\sqrt{2gh}=\sqrt{2(9{,}80)(6{,}0)}\approx11$ m/s (la masse s'annule)\par
+b) Il reste $20\,\%$ : $\tfrac12v^2=0{,}20\,gh$ \ $\Rightarrow$ \ $v=\sqrt{0{,}40(9{,}80)(6{,}0)}\approx4{,}8$ m/s}
+\end{exemple}
+
+\end{document}

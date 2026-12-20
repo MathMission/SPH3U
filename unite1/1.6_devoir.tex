@@ -1,0 +1,46 @@
+\documentclass{mmebernatchez}
+\lecon{1.6}\titrelecon{L'accélération}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Le graphique représente le mouvement d'une voiture ([N] positif).
+\graphe{width=0.72\linewidth,height=5.2cm,xmin=0,xmax=23,ymin=0,ymax=14,xtick={0,2,...,22},ytick={0,2,...,12},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s [N])}}{%
+\addplot[trace] coordinates {(0,8)(3,8)(6,2)(10,2)(14,12)(22,0)};
+\node[font=\small,bleu] at (1.5,9) {A}; \node[font=\small,bleu] at (5,6) {B}; \node[font=\small,bleu] at (8,3) {C};
+\node[font=\small,bleu] at (11.6,8) {D}; \node[font=\small,bleu] at (18.5,7.5) {E};}
+a) Quelle est la vitesse de la voiture à $4{,}0$ s, à $8{,}0$ s et à $18$ s ?\par
+b) Pendant quel(s) segment(s) la vitesse est-elle constante ? \quad c) uniformément accélérée ?\par
+d) Pendant quel(s) segment(s) la voiture ralentit-elle ? \quad e) va-t-elle de plus en plus vite ?\par
+f) Calcule l'accélération des segments B, D et E.
+\rep{80pt}{a) $6{,}0$ m/s [N] ; $2{,}0$ m/s [N] ; $6{,}0$ m/s [N] \quad b) A et C \quad c) B, D et E \quad d) B et E \quad e) D\par
+f) B : $\dfrac{2-8}{3}=-2{,}0$ : $2{,}0$ m/s$^2$ [S] \quad D : $\dfrac{12-2}{4}=2{,}5$ m/s$^2$ [N] \quad E : $\dfrac{0-12}{8}=-1{,}5$ : $1{,}5$ m/s$^2$ [S]}
+\end{question}
+
+\begin{question}Un avion accélère au taux de $3{,}4\times10^2$ (km/h)/min [avant] à partir du repos. Quelle vitesse atteint-il après $2{,}2$ min ?
+\rep{30pt}{$\vec v_2=0+(3{,}4\times10^2)(2{,}2)\approx7{,}5\times10^2$ km/h [avant]}
+\end{question}
+
+\begin{question}Un jeune homme court à $0{,}52$ m/s [E] et accélère à $0{,}52$ m/s$^2$ [E]. Après combien de temps atteint-il $0{,}78$ m/s [E] ?
+\rep{30pt}{$\Delta t=\dfrac{0{,}78-0{,}52}{0{,}52}=0{,}50$ s}
+\end{question}
+
+\begin{question}Une balle de tennis arrive sur une raquette à $20$ m/s [O] et repart à $30$ m/s [E]. Le contact dure $0{,}010$ s. Quelle est l'accélération de la balle ?
+\rep{40pt}{Est positif : $\vec a=\dfrac{30-(-20)}{0{,}010}=5{,}0\times10^3$ m/s$^2$ [E]}
+\end{question}
+
+\begin{question}Une voiture roule à $25$ m/s [avant] et freine avec une accélération de $5{,}0$ m/s$^2$ [arrière]. Combien de temps lui faut-il pour s'arrêter ?
+\rep{30pt}{$\Delta t=\dfrac{0-25}{-5{,}0}=5{,}0$ s}
+\end{question}
+
+\begin{question}Vrai ou faux ? Justifie. « Un objet dont la vitesse est nulle a nécessairement une accélération nulle. »
+\rep{40pt}{Faux. Une balle lancée vers le haut a une vitesse nulle au sommet, mais son accélération est toujours $9{,}80$ m/s$^2$ [bas] : sa vitesse continue de changer.}
+\end{question}
+
+\begin{reponses}
+\item a) $6{,}0$ ; $2{,}0$ ; $6{,}0$ m/s [N] \ b) A, C \ c) B, D, E \ d) B, E \ e) D \ f) $2{,}0$ m/s$^2$ [S] ; $2{,}5$ m/s$^2$ [N] ; $1{,}5$ m/s$^2$ [S]
+\item $7{,}5\times10^2$ km/h [avant]
+\item $0{,}50$ s
+\item $5{,}0\times10^3$ m/s$^2$ [E]
+\item $5{,}0$ s
+\item Faux
+\end{reponses}
+\end{document}

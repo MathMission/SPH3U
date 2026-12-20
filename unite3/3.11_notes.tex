@@ -1,0 +1,39 @@
+\documentclass{mmebernatchez}
+\lecon{3.11}\titrelecon{La demi-vie et la datation radioactive}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La demi-vie}
+
+\begin{aretenir}
+La \textbf{demi-vie} $t_{1/2}$ d'un isotope radioactif est le temps nécessaire pour que la \textbf{moitié} des noyaux d'un échantillon se désintègrent. Elle est constante pour un isotope donné.\par
+Après $n$ demi-vies, il reste :
+\[ N=N_0\left(\tfrac12\right)^{n}\qquad\text{où}\qquad n=\frac{t}{t_{1/2}}\]
+$N_0$ : quantité initiale (masse, nombre de noyaux ou activité) \quad $N$ : quantité restante
+\end{aretenir}
+
+\graphe{width=0.66\linewidth,height=5cm,xmin=0,xmax=4.4,ymin=0,ymax=110,xtick={0,1,2,3,4},ytick={0,12.5,25,50,100},xlabel={nombre de demi-vies},ylabel={\% restant}}{%
+\addplot[trace,domain=0:4.2,samples=60] {100*0.5^x};
+\foreach \n/\p in {1/50,2/25,3/12.5} {\addplot[encre!50,dashed] coordinates {(\n,0)(\n,\p)(0,\p)};}}
+
+\begin{exemple}[L'iode-131]
+L'iode-131, utilisé en médecine, a une demi-vie de $8{,}0$ jours. Il reste combien d'un échantillon de $80$ mg après $24$ jours ?
+\rep{35pt}{$n=\dfrac{24}{8{,}0}=3$ \qquad $N=80\left(\tfrac12\right)^3=10$ mg}
+\end{exemple}
+
+\begin{exemple}[Trouver la demi-vie]
+Après $60$ min, il reste $\tfrac{1}{16}$ d'un échantillon radioactif. Quelle est sa demi-vie ?
+\rep{30pt}{$\left(\tfrac12\right)^n=\tfrac1{16}$ \ $\Rightarrow$ \ $n=4$ \qquad $t_{1/2}=\dfrac{60}{4}=15$ min}
+\end{exemple}
+
+\partie{B}{La datation au carbone-14}
+
+\begin{aretenir}
+Les êtres vivants absorbent du carbone, dont une petite partie est du carbone-14 radioactif ($t_{1/2}=5730$ ans). À sa mort, un organisme cesse d'en absorber : son carbone-14 diminue de moitié tous les $5730$ ans. En mesurant ce qui reste, on estime son âge (jusqu'à environ $50\,000$ ans). Pour les roches, on utilise des isotopes à plus longue demi-vie (uranium-238 : $4{,}5\times10^9$ ans).
+\end{aretenir}
+
+\begin{exemple}[Un os ancien]
+Un os ne contient plus que $25\,\%$ du carbone-14 d'un os actuel. Quel est son âge ?
+\rep{30pt}{$25\,\%=\left(\tfrac12\right)^2$ : $n=2$ \qquad âge $=2(5730)\approx1{,}15\times10^4$ ans}
+\end{exemple}
+
+\end{document}

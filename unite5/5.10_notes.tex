@@ -1,0 +1,47 @@
+\documentclass{mmebernatchez}
+\lecon{5.10}\titrelecon{Le principe du moteur}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La force sur un conducteur}
+
+\begin{aretenir}
+Un fil parcouru par un courant, placé dans un champ magnétique, subit une \textbf{force} : son propre champ interagit avec le champ de l'aimant. C'est le \textbf{principe du moteur}.\par
+La force est la plus grande quand le fil est perpendiculaire au champ ; elle est nulle quand le fil est parallèle au champ. Elle augmente avec le courant et l'intensité du champ.
+\end{aretenir}
+
+\begin{aretenir}[Règle de la main droite nº 3 (main ouverte)]
+Le pouce indique le sens du \textbf{courant} ; les doigts tendus indiquent le sens du \textbf{champ} (du N vers le S) ; la paume pousse dans le sens de la \textbf{force}.
+\end{aretenir}
+
+\begin{exemple}[Le sens de la force]
+Un fil horizontal transporte un courant vers l'est, entre les pôles d'un aimant dont le champ pointe vers le nord. Quel est le sens de la force sur le fil ?
+\rep{30pt}{Pouce à l'est, doigts au nord : la paume pousse vers le haut. La force est dirigée vers le haut.}
+\end{exemple}
+
+\partie{B}{Le moteur électrique à courant continu}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[reponse!70] (-3.5,-1) rectangle (-2.8,1); \node[white,font=\bfseries] at (-3.15,0) {N};
+\fill[bleu!70] (2.8,-1) rectangle (3.5,1); \node[white,font=\bfseries] at (3.15,0) {S};
+\draw[encre,line width=1.6pt] (-1.4,0.7)--(1.4,0.7) (-1.4,-0.7)--(1.4,-0.7) (-1.4,0.7)--(-1.4,-0.7) (1.4,0.7)--(1.4,0.2);
+\draw[->,reponse!80!black,thick] (-1.4,0.95)--(-1.4,1.7) node[above,font=\small] {$\vec F$};
+\draw[->,reponse!80!black,thick] (1.4,-0.95)--(1.4,-1.7) node[below,font=\small] {$\vec F$};
+\node[font=\small,align=center] at (0,0) {bobine};
+\draw[thick] (1.4,0.2) arc (90:-90:0.2); \draw[encre!60] (1.62,0)--(1.9,-0.45); \node[font=\scriptsize] at (1.9,-0.6) {commutateur};
+\end{tikzpicture}
+\end{center}
+
+\begin{aretenir}
+Une \textbf{bobine} (l'induit) est placée entre les pôles d'un aimant. Les deux côtés de la bobine subissent des forces opposées : la bobine tourne.\par
+Le \textbf{commutateur} (anneau fendu) et les \textbf{balais} inversent le sens du courant dans la bobine à chaque demi-tour, ce qui la fait tourner toujours dans le même sens.\par
+Pour un moteur plus puissant : plus de spires, un courant plus grand, un champ plus intense, un noyau de fer.\par
+Le moteur transforme l'énergie électrique en énergie mécanique (cinétique).
+\end{aretenir}
+
+\begin{exemple}[Les haut-parleurs]
+Un haut-parleur contient une bobine attachée à un cône, placée près d'un aimant. Explique comment il produit un son.
+\rep{40pt}{Le courant du signal change rapidement de sens et de grandeur ; la force sur la bobine aussi. La bobine et le cône vibrent et font vibrer l'air : c'est le son.}
+\end{exemple}
+
+\end{document}

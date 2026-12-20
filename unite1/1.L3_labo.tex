@@ -1,0 +1,67 @@
+\documentclass{mmebernatchez}
+\lecon{1.L3}\titrelecon{L'accélération sur un plan incliné}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Étudier le mouvement d'un chariot qu'on pousse vers le haut d'un plan incliné : déterminer son accélération, le moment où il change de direction et la distance qu'il parcourt avant de s'arrêter.
+
+\rubrique{Matériel}
+Capteur de mouvement et interface, piste (plan), chariot, quelques livres.
+
+\begin{securite}
+Le chariot ne doit pas s'approcher à moins de $15$ cm du capteur. Attrape-le au bas de la piste.
+\end{securite}
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Fixe le capteur (position « courte distance ») au haut de la piste ; soulève cette extrémité avec quelques livres. Règle l'acquisition à $10$ mesures par seconde.
+\item Place le chariot au bas de la piste, face au capteur. Démarre l'acquisition et donne une poussée au chariot vers le capteur. Arrête l'acquisition quand il est revenu au bas de la piste.
+\item Affiche le graphique vitesse-temps. Note le temps et la vitesse de chaque point de la partie droite du graphique. (Le capteur compte comme \textbf{négatif} le mouvement vers lui.)
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$t$ (s) & $0{,}2$ & $0{,}4$ & $0{,}6$ & $0{,}8$ & $1{,}0$ & $1{,}2$ & $1{,}4$ & $1{,}6$ & $1{,}8$\\\hline
+$\vec v$ (m/s) & \cel{$-$0,50} & \cel{$-$0,40} & \cel{$-$0,31} & \cel{$-$0,20} & \cel{$-$0,10} & \cel{0,00} & \cel{0,11} & \cel{0,20} & \cel{0,30}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Trace le graphique vitesse-temps et la droite ajustée.
+\grillegraphe{width=0.66\linewidth,height=5.2cm,xmin=0,xmax=2,ymin=-0.7,ymax=0.4,xtick={0,0.2,...,2},ytick={-0.6,-0.4,...,0.4},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s)},yticklabel style={/pgf/number format/fixed},xticklabel style={font=\scriptsize}}{%
+\addplot[reponse,thick,domain=0:1.9] {-0.6+0.5*x};
+\pointrep{(0.2,-0.5)}\pointrep{(0.4,-0.4)}\pointrep{(0.6,-0.31)}\pointrep{(0.8,-0.2)}\pointrep{(1,-0.1)}\pointrep{(1.2,0)}\pointrep{(1.4,0.11)}\pointrep{(1.6,0.2)}\pointrep{(1.8,0.3)}}
+\end{question}
+
+\begin{question}Trouve l'accélération du chariot. Que remarques-tu sur l'accélération pendant la montée et pendant la descente ?
+\rep{45pt}{Pente : $\dfrac{0{,}30-(-0{,}50)}{1{,}8-0{,}2}=0{,}50$ m/s$^2$ (vers le bas de la piste, en s'éloignant du capteur). L'accélération est la même à la montée et à la descente : une seule droite.}
+\end{question}
+
+\begin{question}À quel moment le chariot change-t-il de direction ? Comment le vois-tu ?
+\rep{30pt}{À $1{,}2$ s : la vitesse est nulle (la droite croise l'axe du temps).}
+\end{question}
+
+\begin{question}Quelle distance le chariot parcourt-il vers le haut, de $t=0$ à son arrêt ? (Prolonge la droite jusqu'à $t=0$ et utilise l'aire.)
+\rep{40pt}{À $t=0$, $v=-0{,}60$ m/s. Aire du triangle : $\dfrac{1{,}2\times0{,}60}{2}=0{,}36$ m.}
+\end{question}
+
+\begin{question}Pourquoi le chariot ralentit-il en montant et accélère-t-il en descendant, alors que son accélération ne change pas ?
+\rep{35pt}{L'accélération est toujours vers le bas de la piste. En montant, elle est opposée à la vitesse (ralentissement) ; en descendant, elle est dans le même sens (accélération).}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole avec brouillon, but & /3\\\hline
+Tableau (titre, en-têtes, échelle, incertitude) & /3\\\hline
+Graphique (titre, axes, échelle, barres d'erreur) & /4\\\hline
+Accélération & /4\\\hline
+Distance maximale & /4\\\hline
+\textbf{Total} & \textbf{/18}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Grille reprise de M. Dicaire. Les données en rouge sont des valeurs types (accélération de $0{,}50$ m/s$^2$, angle d'environ $3°$). Bon lien avec la question « vitesse nulle mais accélération non nulle ».
+\end{noteprof}
+\fi
+\end{document}

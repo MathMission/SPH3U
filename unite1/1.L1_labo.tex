@@ -1,0 +1,74 @@
+\documentclass{mmebernatchez}
+\lecon{1.L1}\titrelecon{Incertitudes et chiffres significatifs}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Mesurer des objets avec différents instruments, noter les mesures avec leur incertitude et le bon nombre de chiffres significatifs, puis effectuer des calculs avec ces mesures.
+
+\rubrique{Rappel}
+\begin{aretenir}
+\textbf{Incertitude absolue} (un seul chiffre significatif) : instrument gradué, la moitié de la plus petite division ; instrument électronique, la plus petite unité affichée. On écrit : $1{,}16$ cm $\pm\,0{,}05$ cm.\par
+\textbf{Incertitude relative} $=\dfrac{\text{incertitude absolue}}{\text{valeur mesurée}}\times100\,\%$ \ (au plus deux chiffres significatifs).\par
+\textbf{Chiffres significatifs :} les zéros à gauche ne comptent pas ($0{,}0034$ : 2 c.s.) ; les zéros entre deux chiffres ou à droite après la virgule comptent ($205{,}007$ : 6 c.s. ; $3{,}600\times10^3$ : 4 c.s.).\par
+\textbf{Calculs :} $\times$ et $\div$ : on garde le plus petit nombre de \textbf{chiffres significatifs}. \ $+$ et $-$ : on garde le plus petit nombre de \textbf{décimales}.\par
+\textbf{Opérations sur les incertitudes :} $+$ et $-$ : les incertitudes absolues s'additionnent ; $\times$ et $\div$ : les incertitudes relatives s'additionnent.
+\end{aretenir}
+
+\rubrique{Matériel}
+Règle graduée en cm et en mm, pied à coulisse (si disponible), balance électronique, bloc de bois, pièce de monnaie.
+
+\rubrique{Marche à suivre et observations}
+\begin{enumerate}
+\item Mesure la longueur, la largeur et l'épaisseur du bloc avec la règle. Note chaque mesure avec son incertitude.
+\item Mesure la masse du bloc avec la balance.
+\item Mesure le diamètre d'une pièce de monnaie avec la règle, puis avec le pied à coulisse.
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|l|c|c|c|}\hline
+\rowcolor{papier}Mesure & Valeur & Incertitude absolue & Incertitude relative\\\hline
+longueur du bloc & \cel{12,45 cm} & \cel{$\pm0{,}05$ cm} & \cel{0,40 \%}\\\hline
+largeur du bloc & \cel{6,20 cm} & \cel{$\pm0{,}05$ cm} & \cel{0,81 \%}\\\hline
+épaisseur du bloc & \cel{2,35 cm} & \cel{$\pm0{,}05$ cm} & \cel{2,1 \%}\\\hline
+masse du bloc & \cel{98,6 g} & \cel{$\pm0{,}1$ g} & \cel{0,10 \%}\\\hline
+diamètre (règle) & \cel{2,65 cm} & \cel{$\pm0{,}05$ cm} & \cel{1,9 \%}\\\hline
+diamètre (pied à coulisse) & \cel{2,650 cm} & \cel{$\pm0{,}005$ cm} & \cel{0,19 \%}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Combien de chiffres significatifs ont : a) $0{,}00450$ m ; b) $3005$ kg ; c) $6{,}20\times10^4$ s ; d) $0{,}8$ N ?
+\rep{25pt}{a) 3 \quad b) 4 \quad c) 3 \quad d) 1}
+\end{question}
+
+\begin{question}Calcule le volume du bloc avec le bon nombre de chiffres significatifs, puis son incertitude relative et absolue.
+\rep{55pt}{$V=12{,}45\times6{,}20\times2{,}35\approx181$ cm$^3$ (3 c.s.)\par
+Incertitude relative : $0{,}40+0{,}81+2{,}1\approx3{,}3\,\%$ \qquad absolue : $0{,}033\times181\approx6$ cm$^3$ \qquad $V=181\pm6$ cm$^3$}
+\end{question}
+
+\begin{question}Calcule la masse volumique du bloc ($\rho=m/V$) avec son incertitude. De quel bois s'agit-il probablement (pin : $0{,}50$ g/cm$^3$ ; érable : $0{,}70$ g/cm$^3$) ?
+\rep{40pt}{$\rho=\dfrac{98{,}6}{181}\approx0{,}545$ g/cm$^3$ ; incertitude relative $\approx3{,}4\,\%$ : $\rho=0{,}55\pm0{,}02$ g/cm$^3$ : probablement du pin.}
+\end{question}
+
+\begin{question}Additionne en respectant les règles : $3{,}012$ m $+28{,}39$ m $+16{,}5$ m $+7{,}81$ m.
+\rep{25pt}{$55{,}712$ m $\to55{,}7$ m (une seule décimale)}
+\end{question}
+
+\begin{question}Pourquoi l'épaisseur du bloc a-t-elle la plus grande incertitude relative ? Quel instrument réduirait cette incertitude ?
+\rep{35pt}{C'est la plus petite mesure, avec la même incertitude absolue que les autres. Le pied à coulisse ($\pm0{,}005$ cm) la réduirait par 10.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Tableau des mesures (valeurs, unités, incertitudes) & /4\\\hline
+Chiffres significatifs (question 1) & /2\\\hline
+Volume et masse volumique avec incertitudes & /6\\\hline
+Calculs (questions 4 et 5) & /4\\\hline
+Présentation et rigueur & /2\\\hline
+\textbf{Total} & \textbf{/18}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Ce labo regroupe les deux documents de M. Dicaire « Incertitudes » et « Chiffres significatifs ». Les valeurs en rouge sont des valeurs types. À faire en début de cours : les règles d'incertitude servent ensuite dans tous les rapports de laboratoire (barres d'erreur, \% d'erreur).
+\end{noteprof}
+\fi
+\end{document}

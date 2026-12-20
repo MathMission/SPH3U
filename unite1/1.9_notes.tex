@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{1.9}\titrelecon{La gravité et la chute libre}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La chute libre}
+
+\begin{aretenir}
+Un objet est en \textbf{chute libre} quand la seule force qui agit sur lui est la gravité.\par
+Près de la surface de la Terre, tous les objets en chute libre ont la même accélération, \textbf{peu importe leur masse} :
+\[ \vec a_g=9{,}80\ \text{m/s}^2\ [\text{bas}]\]
+La chute libre est un MUA : on utilise les cinq équations de la leçon 1.8 avec $\vec a=\vec a_g$.\par
+Si [haut] est positif, $a=-9{,}80$ m/s$^2$. \ Au sommet de sa trajectoire, un objet lancé vers le haut a une vitesse \textbf{nulle}, mais son accélération est toujours $9{,}80$ m/s$^2$ [bas].
+\end{aretenir}
+
+\begin{aretenir}[La résistance de l'air]
+Dans l'air, la résistance de l'air s'oppose au mouvement et augmente avec la vitesse. Un objet qui tombe longtemps finit par atteindre une vitesse maximale constante, la \textbf{vitesse limite} (ex. un parachutiste). Dans ce cours, on néglige la résistance de l'air, sauf mention contraire.
+\end{aretenir}
+
+\partie{B}{Exemples}
+
+\begin{exemple}[Objet lâché]
+On lâche une pierre du haut d'une falaise de $45$ m. a) Combien de temps dure la chute ? b) À quelle vitesse frappe-t-elle le sol ?
+\rep{55pt}{[bas] positif : $v_1=0$, $a=9{,}80$ m/s$^2$, $\Delta d=45$ m\par
+a) $45=\tfrac12(9{,}80)(\Delta t)^2$ : \ $\Delta t=\sqrt{\dfrac{2(45)}{9{,}80}}\approx3{,}0$ s \quad b) $v_2=\sqrt{2(9{,}80)(45)}\approx29{,}7$ m/s [bas]}
+\end{exemple}
+
+\begin{exemple}[Objet lancé vers le haut]
+Un projectile est tiré verticalement à $500$ m/s. a) Combien de temps met-il pour atteindre le sommet ? b) Quelle hauteur atteint-il ?
+\rep{55pt}{[haut] positif : $v_1=500$ m/s, $v_2=0$ (sommet), $a=-9{,}80$ m/s$^2$\par
+a) $\Delta t=\dfrac{0-500}{-9{,}80}\approx51{,}0$ s \quad b) $\Delta d=\dfrac{0-500^2}{2(-9{,}80)}\approx1{,}28\times10^4$ m}
+\end{exemple}
+
+\begin{exemple}[Un objet lâché d'un ballon qui monte]
+Une montgolfière monte à $9{,}00$ m/s. À $80{,}0$ m du sol, on lâche un sac de sable. Combien de temps le sac met-il pour toucher le sol ?
+\rep{80pt}{[haut] positif. Au départ, le sac a la vitesse du ballon : $v_1=+9{,}00$ m/s ; $\Delta d=-80{,}0$ m ; $a=-9{,}80$ m/s$^2$\par
+Équation \eq{3} : $-80{,}0=9{,}00\,\Delta t-4{,}90(\Delta t)^2$ \ $\Rightarrow$ \ $4{,}90(\Delta t)^2-9{,}00\,\Delta t-80{,}0=0$\par
+$\Delta t=\dfrac{9{,}00+\sqrt{81{,}0+1568}}{9{,}80}\approx5{,}06$ s}
+\end{exemple}
+
+\end{document}

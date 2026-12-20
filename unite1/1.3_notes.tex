@@ -1,0 +1,49 @@
+\documentclass{mmebernatchez}
+\lecon{1.3}\titrelecon{Les graphiques position-temps}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{Représenter un mouvement uniforme}
+
+Une voiture part de la position $0$ m et roule à $20$ m/s [E]. Complète le tableau, puis trace le graphique.
+\begin{center}\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$t$ (s) & $0$ & $1$ & $2$ & $3$ & $4$\\\hline
+$\vec d$ (m [E]) & $0$ & \cel{20} & \cel{40} & \cel{60} & \cel{80}\\\hline
+\end{tabular}\end{center}
+\grillegraphe{width=0.55\linewidth,height=4.6cm,xmin=0,xmax=4.5,ymin=0,ymax=90,xtick={0,1,...,4},ytick={0,20,...,80},xlabel={$t$ (s)},ylabel={$\vec d$ (m [E])}}{%
+\addplot[reponse,thick,mark=*,mark options={fill=reponse}] coordinates {(0,0)(1,20)(2,40)(3,60)(4,80)};}
+
+\begin{aretenir}
+Sur un graphique position-temps, une \textbf{droite} indique une vitesse vectorielle constante (mouvement uniforme).\par
+La \textbf{pente} de la droite donne la \textbf{vitesse vectorielle} : \qquad $\vec v=\text{pente}=\dfrac{\Delta\vec d}{\Delta t}=\dfrac{\vec d_2-\vec d_1}{t_2-t_1}$\par
+Pente positive : l'objet avance dans le sens positif. \ Pente négative : il recule. \ Pente nulle : il est immobile.\par
+Plus la pente est forte, plus l'objet va vite.
+\end{aretenir}
+
+\begin{exemple}[Trois coureurs]
+Détermine la vitesse vectorielle de chaque coureur.
+\graphe{width=0.6\linewidth,height=5cm,xmin=0,xmax=10.5,ymin=0,ymax=65,xtick={0,2,...,10},ytick={0,10,...,60},xlabel={$t$ (s)},ylabel={$\vec d$ (m [E])}}{%
+\addplot[trace] coordinates {(0,0)(10,60)} node[pos=0.85,above left,font=\small] {A};
+\addplot[trace,dashed] coordinates {(0,20)(10,40)} node[pos=0.9,above,font=\small] {B};
+\addplot[trace,dotted] coordinates {(0,50)(10,10)} node[pos=0.85,above right,font=\small] {C};}
+\rep{55pt}{A : $\dfrac{60-0}{10}=6{,}0$ m/s [E] \qquad B : $\dfrac{40-20}{10}=2{,}0$ m/s [E] \qquad C : $\dfrac{10-50}{10}=-4{,}0$ m/s : $4{,}0$ m/s [O]}
+\end{exemple}
+
+\partie{B}{Un mouvement en plusieurs étapes}
+
+\begin{exemple}[La coureuse]
+Le graphique représente le trajet d'une coureuse ([N] positif).
+\graphe{width=0.72\linewidth,height=5.2cm,xmin=0,xmax=520,ymin=0,ymax=800,xtick={0,100,...,500},ytick={0,250,500,750},xlabel={$t$ (s)},ylabel={$\vec d$ (m [N])}}{%
+\addplot[trace] coordinates {(0,0)(100,500)(200,750)(300,750)(500,250)};
+\node[font=\small,bleu] at (40,330) {A}; \node[font=\small,bleu] at (150,680) {B};
+\node[font=\small,bleu] at (250,700) {C}; \node[font=\small,bleu] at (420,620) {D};}
+a) Quand court-elle le plus vite ? \quad b) Quel est le point le plus éloigné atteint ? \quad c) Quand se repose-t-elle ?
+\rep{40pt}{a) Segment A (la pente la plus forte). \quad b) $750$ m [N] du départ. \quad c) De $200$ s à $300$ s (pente nulle).}
+d) Détermine son déplacement de $0$ à $200$ s, de $100$ à $300$ s, de $300$ à $500$ s et de $0$ à $500$ s.
+\rep{40pt}{$750$ m [N] \quad ; \quad $750-500=250$ m [N] \quad ; \quad $250-750=-500$ m : $500$ m [S] \quad ; \quad $250$ m [N]}
+e) Détermine la vitesse vectorielle de chaque segment. \quad f) Quelle distance totale a-t-elle parcourue ?
+\rep{55pt}{e) A : $5{,}0$ m/s [N] \quad B : $2{,}5$ m/s [N] \quad C : $0$ m/s \quad D : $\dfrac{-500}{200}=2{,}5$ m/s [S]\par
+f) $500+250+0+500=1250$ m}
+\end{exemple}
+
+\end{document}

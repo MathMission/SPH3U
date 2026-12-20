@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{1.7}\titrelecon{L'aire sous la courbe vitesse-temps}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}
+Sur un graphique vitesse-temps, l'\textbf{aire sous la courbe} donne le \textbf{déplacement}, même quand la vitesse change.\par\vspace{2pt}
+\begin{tabular}{@{}lll@{}}
+Rectangle : & $A=b\times h$ & (vitesse constante)\\
+Triangle : & $A=\dfrac{b\times h}{2}$ & (départ ou arrivée au repos)\\[6pt]
+Trapèze : & $A=\dfrac{h_1+h_2}{2}\times b$ & (la vitesse passe de $v_1$ à $v_2$)\\
+\end{tabular}\par\vspace{2pt}
+Ici, la « base » $b$ est un intervalle de temps et les « hauteurs » sont des vitesses. Une aire sous l'axe est négative.
+\end{aretenir}
+
+\begin{exemple}[Démarrer, puis rouler]
+Une voiture accélère uniformément de $0$ à $20$ m/s [E] en $10$ s, puis roule à vitesse constante pendant $10$ s.
+\graphe{width=0.62\linewidth,height=4.8cm,xmin=0,xmax=21,ymin=0,ymax=24,xtick={0,2,...,20},ytick={0,5,...,20},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s [E])}}{%
+\addplot[trace] coordinates {(0,0)(10,20)(20,20)};
+\ifenseignant\fill[reponse,opacity=0.15] (axis cs:0,0)--(axis cs:10,20)--(axis cs:20,20)--(axis cs:20,0)--cycle;\fi}
+a) Calcule le déplacement pendant chaque étape, puis le déplacement total. \quad b) Calcule la vitesse moyenne.
+\rep{55pt}{a) Triangle : $\dfrac{10\times20}{2}=100$ m \quad Rectangle : $10\times20=200$ m \quad Total : $300$ m [E]\par
+b) $v_{moy}=\dfrac{300}{20}=15$ m/s}
+\end{exemple}
+
+\begin{exemple}[Un trapèze]
+Une cycliste passe uniformément de $4{,}0$ m/s à $10$ m/s [N] en $6{,}0$ s. Quel est son déplacement ?
+\rep{40pt}{Trapèze : $\Delta\vec d=\dfrac{4{,}0+10}{2}\times6{,}0=42$ m [N]}
+\end{exemple}
+
+\begin{exemple}[Aller et retour]
+Une balle roule vers le haut d'une pente ([haut] positif).
+\graphe{width=0.6\linewidth,height=5cm,xmin=0,xmax=8.5,ymin=-4,ymax=7,xtick={0,1,...,8},ytick={-4,-2,...,6},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s)}}{%
+\addplot[trace] coordinates {(0,6)(8,-2)};}
+a) Quand la balle s'arrête-t-elle ? \quad b) Quel est son déplacement de $0$ à $6$ s ? de $6$ à $8$ s ? de $0$ à $8$ s ?\par
+c) Quelle distance a-t-elle parcourue en $8$ s ?
+\rep{70pt}{a) À $6{,}0$ s ($\vec v=0$). \quad b) $\dfrac{6\times6}{2}=18$ m [haut] \ ; \ $\dfrac{2\times(-2)}{2}=-2$ m : $2$ m [bas] \ ; \ $18-2=16$ m [haut]\par
+c) $18+2=20$ m}
+\end{exemple}
+
+\end{document}

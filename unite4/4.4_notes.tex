@@ -1,0 +1,47 @@
+\documentclass{mmebernatchez}
+\lecon{4.4}\titrelecon{Les ondes sonores}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La nature du son}
+
+\begin{aretenir}
+Le son est une onde \textbf{longitudinale} produite par un objet qui vibre. Il a besoin d'un \textbf{milieu} (solide, liquide ou gaz) : il ne se propage pas dans le vide.\par
+Dans l'air, l'onde sonore est une suite de \textbf{compressions} (pression plus haute) et de \textbf{raréfactions} (pression plus basse).\par
+La \textbf{hauteur} d'un son (grave ou aigu) dépend de sa \textbf{fréquence} ; son \textbf{intensité} (fort ou faible) dépend de son \textbf{amplitude}.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[x=0.8cm]
+\foreach \x in {0,0.15,...,12} {\pgfmathsetmacro\d{0.4*sin(90*\x)}\draw[bleu,line width=0.9pt] (\x+\d,0)--(\x+\d,1.2);}
+\node[font=\small,above] at (2,1.25) {compression}; \node[font=\small,above] at (8,1.25) {raréfaction};
+\draw[<->,reponse!80!black,thick] (2,-0.35)--(6,-0.35) node[midway,below,font=\small] {$\lambda$};
+\end{tikzpicture}
+\end{center}
+
+\partie{B}{Le spectre sonore}
+
+\begin{aretenir}
+L'oreille humaine entend les fréquences d'environ \textbf{20 Hz} à \textbf{20 000 Hz} (sons audibles).\par
+\textbf{Infrasons} : moins de $20$ Hz (éléphants, séismes). \quad \textbf{Ultrasons} : plus de $20\,000$ Hz (chauves-souris, échographie, sonar).
+\end{aretenir}
+
+\partie{C}{La vitesse du son}
+
+\begin{aretenir}
+Le son se propage plus vite dans les solides que dans les liquides, et plus vite dans les liquides que dans les gaz (acier : $\approx5000$ m/s ; eau : $\approx1500$ m/s).\par
+Dans l'air, la vitesse dépend de la température $T$ (en $°$C) :
+\[ v=331\ \text{m/s}+(0{,}6\ \text{m/s/°C})\,T\]
+Un \textbf{écho} est un son réfléchi ; on mesure souvent un temps d'aller-retour : $d=\dfrac{v\,\Delta t}{2}$.
+\end{aretenir}
+
+\begin{exemple}[Un écho dans les montagnes]
+Par une journée à $20\,°$C, une randonneuse crie face à une falaise. Elle entend l'écho $1{,}5$ s plus tard. À quelle distance est la falaise ?
+\rep{40pt}{$v=331+0{,}6(20)=343$ m/s \qquad $d=\dfrac{343(1{,}5)}{2}\approx2{,}6\times10^2$ m}
+\end{exemple}
+
+\begin{exemple}[L'orage]
+On voit un éclair, puis on entend le tonnerre $3{,}0$ s plus tard ($T=20\,°$C). À quelle distance l'éclair a-t-il frappé ? (La lumière arrive presque instantanément.)
+\rep{30pt}{$d=343(3{,}0)\approx1{,}0\times10^3$ m (environ $1$ km)}
+\end{exemple}
+
+\end{document}

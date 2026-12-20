@@ -1,0 +1,48 @@
+\documentclass{mmebernatchez}
+\lecon{1.4}\titrelecon{Vitesse moyenne et vitesse instantanée}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Une balle roule vers le haut d'une pente, ralentit, s'arrête, puis redescend. Le graphique représente sa position ([N] positif).
+\graphe{clip=true,width=0.7\linewidth,height=6cm,xmin=0,xmax=21,ymin=0,ymax=110,xtick={0,2,...,20},ytick={0,10,...,100},xlabel={$t$ (s)},ylabel={$\vec d$ (m [N])},yticklabel style={font=\scriptsize}}{%
+\addplot[trace,domain=0:20,samples=80] {20*x-x^2};
+\ifenseignant
+\addplot[reponse,thick] coordinates {(0,25)(12.5,150)};
+\addplot[reponse,thick] coordinates {(4,100)(16,100)};
+\addplot[reponse,thick] coordinates {(10,125)(20,25)};
+\fi}
+a) Calcule la vitesse vectorielle moyenne de $0$ à $5{,}0$ s, puis de $5{,}0$ à $15{,}0$ s.\par
+b) À quel moment la vitesse vectorielle est-elle nulle ?\par
+c) Trace les tangentes et détermine la vitesse vectorielle instantanée à $5{,}0$ s et à $15{,}0$ s.
+\rep{95pt}{a) $\dfrac{75-0}{5{,}0}=15$ m/s [N] \qquad $\dfrac{75-75}{10{,}0}=0$ m/s (même position au début et à la fin)\par
+b) À $10$ s (sommet de la courbe, tangente horizontale).\par
+c) À $5{,}0$ s : tangente par $(2{,}5\,;\,50)$ et $(7{,}5\,;\,100)$ : $\dfrac{50}{5{,}0}=10$ m/s [N]\par
+\quad À $15{,}0$ s : tangente par $(12{,}5\,;\,100)$ et $(17{,}5\,;\,50)$ : $\dfrac{50-100}{5{,}0}=-10$ m/s : $10$ m/s [S] (elle redescend).}
+\end{question}
+
+\begin{question}Le tableau donne la position d'une voiture qui démarre.
+\begin{center}\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$t$ (s) & $0$ & $2$ & $4$ & $6$ & $8$ & $10$ & $12$\\\hline
+$\vec d$ (m [E]) & $0$ & $1{,}0$ & $4{,}0$ & $9{,}0$ & $16$ & $25$ & $36$\\\hline
+\end{tabular}\end{center}
+a) Trace le graphique position-temps. \quad b) Calcule la vitesse vectorielle moyenne de $0$ à $8$ s.\par
+c) Détermine la vitesse instantanée à $4$ s et à $10$ s. Que remarques-tu en comparant b) et la vitesse à $4$ s ?
+\grillegraphe{width=0.6\linewidth,height=5.2cm,xmin=0,xmax=12.5,ymin=0,ymax=38,xtick={0,2,...,12},ytick={0,5,...,35},xlabel={$t$ (s)},ylabel={$\vec d$ (m [E])}}{%
+\addplot[reponse,thick,domain=0:12,samples=50] {0.25*x^2};
+\addplot[reponse,thick,dashed] coordinates {(2,0)(12,20)};
+\addplot[reponse,thick,dashed] coordinates {(5,0)(12,35)};}
+\rep{60pt}{b) $\dfrac{16-0}{8}=2{,}0$ m/s [E]\par
+c) À $4$ s : tangente par $(2\,;\,0)$ et $(12\,;\,20)$ : $2{,}0$ m/s [E]. \ À $10$ s : tangente par $(5\,;\,0)$ et $(12\,;\,35)$ : $5{,}0$ m/s [E].\par
+La vitesse moyenne de $0$ à $8$ s égale la vitesse instantanée au milieu de l'intervalle (à $4$ s).}
+\end{question}
+
+\begin{question}Associe chaque description à une forme de courbe position-temps : a) l'objet ralentit en avançant ; b) l'objet accélère en avançant ; c) l'objet fait demi-tour.
+\rep{40pt}{a) La courbe monte en s'aplatissant. \ b) La courbe monte de plus en plus vite. \ c) La courbe atteint un sommet (tangente horizontale), puis redescend.}
+\end{question}
+
+\begin{reponses}
+\item a) $15$ m/s [N] ; $0$ \ b) $10$ s \ c) $10$ m/s [N] ; $10$ m/s [S]
+\item b) $2{,}0$ m/s [E] \ c) $2{,}0$ m/s [E] ; $5{,}0$ m/s [E]
+\item S'aplatit ; se redresse ; sommet
+\end{reponses}
+\end{document}

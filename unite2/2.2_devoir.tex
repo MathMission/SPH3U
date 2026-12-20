@@ -1,0 +1,45 @@
+\documentclass{mmebernatchez}
+\lecon{2.2}\titrelecon{La première loi de Newton}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Détermine la force nette pour chacun des diagrammes. Dans quel cas l'objet peut-il être au repos ?
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\foreach \dx/\lab in {0/a), 4.5/b), 9/c)} \node[font=\small] at (\dx-1.2,1.3) {\lab};
+\node[draw,minimum size=0.6cm] (a) at (0,0) {};
+\draw[->,thick] (a.east)--++(1.3,0) node[right,font=\scriptsize] {$3{,}0$ N}; \draw[->,thick] (a.west)--++(-0.9,0) node[left,font=\scriptsize] {$2{,}0$ N};
+\node[draw,minimum size=0.6cm] (b) at (4.5,0) {};
+\draw[->,thick] (b.north)--++(0,1.1) node[right,font=\scriptsize] {$7{,}0$ N}; \draw[->,thick] (b.south)--++(0,-0.8) node[right,font=\scriptsize] {$5{,}0$ N};
+\node[draw,minimum size=0.6cm] (c) at (9,0) {};
+\draw[->,thick] (c.east)--++(1,0) node[right,font=\scriptsize] {$4{,}0$ N}; \draw[->,thick] (c.west)--++(-1,0) node[left,font=\scriptsize] {$4{,}0$ N};
+\draw[->,thick] (c.north)--++(0,0.8) node[right,font=\scriptsize] {$6{,}0$ N}; \draw[->,thick] (c.south)--++(0,-0.8) node[right,font=\scriptsize] {$6{,}0$ N};
+\end{tikzpicture}
+\end{center}
+\rep{30pt}{a) $1{,}0$ N [droite] \quad b) $2{,}0$ N [haut] \quad c) $0$ N : seul l'objet c) peut être au repos.}
+\end{question}
+
+\begin{question}Un avion à réaction vole à vitesse constante en ligne droite, horizontalement. Que peux-tu dire des forces qui agissent sur lui ? Trace son diagramme de forces.
+\rep{45pt}{La force nette est nulle : la poussée équilibre la résistance de l'air, et la portance équilibre la gravité.}
+\end{question}
+
+\begin{question}Un bateau de $1200$ kg accélère uniformément à $0{,}5$ m/s$^2$ en ligne droite. Les forces qui agissent sur lui sont-elles équilibrées ? Pourquoi ?
+\rep{30pt}{Non : il accélère, donc la force nette n'est pas nulle (1\textsuperscript{re} loi).}
+\end{question}
+
+\begin{question}Explique, à l'aide de l'inertie : a) pourquoi on secoue une bouteille de ketchup à l'envers puis on l'arrête brusquement ; b) pourquoi les appuie-têtes protègent le cou lors d'une collision par l'arrière.
+\rep{60pt}{a) Quand la bouteille s'arrête, le ketchup tend à continuer son mouvement et sort de la bouteille.\par
+b) La voiture est poussée vers l'avant ; la tête tend à rester sur place. L'appuie-tête la pousse en même temps que le corps.}
+\end{question}
+
+\begin{question}Une rondelle glisse sur une patinoire et ralentit lentement. Un élève dit : « La rondelle ralentit parce que la force du bâton s'épuise. » Corrige cette affirmation.
+\rep{40pt}{Après le tir, le bâton n'exerce plus aucune force. La rondelle ralentit à cause du frottement de la glace et de l'air ; sans frottement, elle continuerait à vitesse constante.}
+\end{question}
+
+\begin{reponses}
+\item a) $1{,}0$ N [droite] \ b) $2{,}0$ N [haut] \ c) $0$ N (au repos possible)
+\item $\vec F_{net}=0$
+\item Non
+\item Inertie
+\item Le frottement la ralentit
+\end{reponses}
+\end{document}

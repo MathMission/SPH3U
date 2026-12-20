@@ -1,0 +1,66 @@
+\documentclass{mmebernatchez}
+\lecon{1.L2}\titrelecon{Le mouvement uniforme}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Vérifier si tu es capable de déplacer un objet à vitesse constante, et analyser son mouvement à l'aide d'un graphique position-temps.
+
+\rubrique{Matériel}
+Capteur de mouvement et interface (GLX ou logiciel), un livre, ruban à mesurer.
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Branche le capteur de mouvement (position « longue distance ») et règle l'acquisition à $2$ mesures par seconde. Affiche le graphique position-temps.
+\item Tiens un livre à environ $30$ cm devant le capteur. Lis toutes les étapes avant de commencer.
+\item Démarre l'acquisition. Éloigne le livre du capteur à vitesse constante jusqu'à environ $60$ cm, fais une pause d'environ $2$ s, puis ramène le livre à sa position de départ à vitesse constante. Arrête l'acquisition.
+\item Observe le graphique : comprends-tu ce que représente chaque partie ? Affiche le tableau des données et note-les.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c||c|c|}\hline
+\rowcolor{papier}$t$ (s) $\pm0{,}01$ & $\vec d$ (m) $\pm0{,}001$ & $t$ (s) $\pm0{,}01$ & $\vec d$ (m) $\pm0{,}001$\\\hline
+$0{,}00$ & \cel{0,303} & $3{,}00$ & \cel{0,605}\\\hline
+$0{,}50$ & \cel{0,321} & $3{,}50$ & \cel{0,607}\\\hline
+$1{,}00$ & \cel{0,448} & $4{,}00$ & \cel{0,605}\\\hline
+$1{,}50$ & \cel{0,604} & $4{,}50$ & \cel{0,535}\\\hline
+$2{,}00$ & \cel{0,607} & $5{,}00$ & \cel{0,299}\\\hline
+$2{,}50$ & \cel{0,605} & $5{,}50$ & \cel{0,288}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Trace le graphique position-temps. Trace des droites ajustées pour l'aller et le retour (ne les force pas à passer par l'origine).
+\grillegraphe{width=0.7\linewidth,height=5.2cm,xmin=0,xmax=6,ymin=0,ymax=0.7,xtick={0,0.5,...,5.5},ytick={0,0.1,...,0.7},xlabel={$t$ (s)},ylabel={$\vec d$ (m)},yticklabel style={/pgf/number format/fixed},xticklabel style={font=\scriptsize}}{%
+\pointrep{(0,0.303)}\pointrep{(0.5,0.321)}\pointrep{(1,0.448)}\pointrep{(1.5,0.604)}\pointrep{(2,0.607)}\pointrep{(2.5,0.605)}\pointrep{(3,0.605)}\pointrep{(3.5,0.607)}\pointrep{(4,0.605)}\pointrep{(4.5,0.535)}\pointrep{(5,0.299)}\pointrep{(5.5,0.288)}
+\addplot[reponse,thick] coordinates {(0.45,0.31)(1.55,0.62)}; \addplot[reponse,thick] coordinates {(1.5,0.606)(4.1,0.606)}; \addplot[reponse,thick] coordinates {(4.05,0.60)(5.05,0.29)};}
+\end{question}
+
+\begin{question}Calcule la vitesse vectorielle moyenne quand le livre s'éloigne du capteur, puis quand il s'en approche.
+\rep{45pt}{Éloignement ($0{,}5$ à $1{,}5$ s) : $\dfrac{0{,}604-0{,}321}{1{,}0}\approx0{,}28$ m/s [s'éloigne]\par
+Approche ($4{,}0$ à $5{,}0$ s) : $\dfrac{0{,}299-0{,}605}{1{,}0}\approx-0{,}31$ m/s : $0{,}31$ m/s [vers le capteur]}
+\end{question}
+
+\begin{question}Pendant quel intervalle de temps le livre est-il au repos ? Comment le vois-tu sur le graphique ?
+\rep{30pt}{De $1{,}5$ s à $4{,}0$ s environ : la position ne change pas (pente nulle).}
+\end{question}
+
+\begin{question}As-tu réussi à déplacer le livre à vitesse constante ? Justifie à l'aide de la forme du graphique, et nomme une source d'erreur.
+\rep{45pt}{Presque : les points de l'aller et du retour sont à peu près alignés. Au début et à la fin de chaque déplacement, la courbe s'arrondit (on accélère et on ralentit). Sources d'erreur : main qui tremble, livre pas perpendiculaire au capteur.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole et but & /2\\\hline
+Tableau (titre, en-têtes, unités, incertitudes) & /3\\\hline
+Graphique (titre, axes, échelle, droites ajustées) & /4\\\hline
+Vitesses à l'aller et au retour & /4\\\hline
+Repos et conclusion & /3\\\hline
+\textbf{Total} & \textbf{/16}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Les données en rouge sont celles de M. Dicaire. Son protocole original donne les touches du GLX (PASCO) ; les étapes sont ici générales. Variante : les élèves essaient de reproduire un graphique position-temps projeté au tableau en marchant devant le capteur.
+\end{noteprof}
+\fi
+\end{document}

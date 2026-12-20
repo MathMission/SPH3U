@@ -1,0 +1,35 @@
+\documentclass{mmebernatchez}
+\lecon{5.5}\titrelecon{Les circuits en parallèle}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$\Delta V_T$] (0,2.6) -- (6,2.6);
+\draw (2,2.6) to[R,l_=$R_1$] (2,0); \draw (4,2.6) to[R,l_=$R_2$] (4,0); \draw (6,2.6) to[R,l_=$R_3$] (6,0);
+\draw (0,0) -- (6,0);
+\end{circuitikz}
+\end{center}
+
+\begin{aretenir}
+Dans un circuit \textbf{en parallèle}, le courant se divise entre plusieurs branches.\par\vspace{2pt}
+\begin{tabular}{@{}ll@{}}
+Tension : & $\Delta V_T=\Delta V_1=\Delta V_2=\Delta V_3$ \quad (la même pour chaque branche)\\
+Courant (loi des nœuds) : & $I_T=I_1+I_2+I_3$\\
+Résistance équivalente : & $\dfrac{1}{R_T}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}$\\
+\end{tabular}\par\vspace{2pt}
+$R_T$ est toujours \textbf{plus petite} que la plus petite résistance. La branche de plus faible résistance reçoit le plus grand courant.\par
+Les maisons sont câblées en parallèle : chaque appareil reçoit $120$ V et fonctionne indépendamment des autres.
+\end{aretenir}
+
+\begin{exemple}[Résistance équivalente]
+Calcule la résistance équivalente de résistances de $25\ \Omega$, $40\ \Omega$ et $10\ \Omega$ en parallèle.
+\rep{30pt}{$\dfrac1{R_T}=\dfrac1{25}+\dfrac1{40}+\dfrac1{10}=0{,}165$ \ $\Rightarrow$ \ $R_T\approx6{,}1\ \Omega$}
+\end{exemple}
+
+\begin{exemple}[Analyse complète]
+Des résistances de $6{,}0\ \Omega$ et de $12\ \Omega$ sont en parallèle sur une source de $12$ V. Calcule $R_T$, $I_T$ et le courant dans chaque branche.
+\rep{55pt}{$\dfrac1{R_T}=\dfrac16+\dfrac1{12}=\dfrac3{12}$ : $R_T=4{,}0\ \Omega$ \qquad $I_T=\dfrac{12}{4{,}0}=3{,}0$ A\par
+$I_1=\dfrac{12}{6{,}0}=2{,}0$ A \quad $I_2=\dfrac{12}{12}=1{,}0$ A \quad (vérification : $2{,}0+1{,}0=3{,}0$ A)}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,49 @@
+\documentclass{mmebernatchez}
+\lecon{2.4}\titrelecon{La troisième loi de Newton}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{Action et réaction}
+
+\begin{aretenir}[Troisième loi de Newton]
+Quand un objet A exerce une force sur un objet B, l'objet B exerce en même temps sur A une force de \textbf{même grandeur} et de \textbf{direction opposée} :
+\[ \vec F_{A\to B}=-\vec F_{B\to A}\]
+Les forces d'action et de réaction agissent sur des objets \textbf{différents} : elles ne s'annulent donc jamais l'une l'autre.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\draw[fill=encre!10] (-2.2,-0.5) rectangle (-0.05,0.5); \node[font=\small] at (-1.1,0) {patineuse A};
+\draw[fill=encre!10] (0.05,-0.5) rectangle (2.2,0.5); \node[font=\small] at (1.1,0) {patineur B};
+\draw[->,reponse!85!black,line width=1.4pt] (0.3,0.75)--(1.9,0.75) node[above,font=\small] {$\vec F_{A\to B}$};
+\draw[->,bleu,line width=1.4pt] (-0.3,0.75)--(-1.9,0.75) node[above,font=\small] {$\vec F_{B\to A}$};
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Décrire la réaction]
+Décris la force de réaction dans chaque cas.\par
+a) Un joueur frappe un ballon avec une force de $500$ N [N]. \quad b) Un livre exerce une force de $25$ N [bas] sur une table.\par
+c) La Terre attire une pomme vers le bas avec une force de $5$ N.
+\rep{55pt}{a) Le ballon exerce une force de $500$ N [S] sur le pied du joueur.\par
+b) La table exerce une force de $25$ N [haut] sur le livre.\par
+c) La pomme attire la Terre vers le haut avec une force de $5$ N (l'effet est imperceptible, car la masse de la Terre est énorme).}
+\end{exemple}
+
+\begin{exemple}[Marcher et nager]
+Explique comment la troisième loi te permet de marcher.
+\rep{40pt}{Ton pied pousse le sol vers l'arrière (action) ; le sol pousse ton pied vers l'avant (réaction). C'est cette force du sol qui te fait avancer. Sur une glace parfaitement lisse, tu ne pourrais pas pousser le sol.}
+\end{exemple}
+
+\partie{B}{Les systèmes d'objets reliés}
+
+\begin{aretenir}
+Pour des objets reliés qui bougent ensemble, on peut d'abord considérer le \textbf{système entier} (masse totale) pour trouver l'accélération ; les forces entre les objets du système sont internes et s'annulent.\par
+Ensuite, on isole \textbf{un seul objet} pour trouver la force entre les objets (tension, force de contact).
+\end{aretenir}
+
+\begin{exemple}[Deux traîneaux]
+Deux traîneaux sont reliés par une corde : le premier a une masse de $60$ kg et le second, $40$ kg. On tire le premier avec une force de $250$ N [E]. Le frottement est négligeable. Calcule : a) l'accélération ; b) la tension dans la corde entre les traîneaux.
+\rep{55pt}{a) Système : $a=\dfrac{250}{60+40}=2{,}5$ m/s$^2$ [E]\par
+b) Traîneau de $40$ kg seul : la seule force horizontale est la tension : $F_T=40(2{,}5)=1{,}0\times10^2$ N [E]}
+\end{exemple}
+
+\end{document}

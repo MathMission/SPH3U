@@ -1,0 +1,33 @@
+\documentclass{mmebernatchez}
+\lecon{5.4}\titrelecon{Les circuits en série}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$\Delta V_T$] (0,2.6) to[R,l=$R_1$] (3,2.6) to[R,l=$R_2$] (6,2.6) to[R,l=$R_3$] (6,0) -- (0,0);
+\end{circuitikz}
+\end{center}
+
+\begin{aretenir}
+Dans un circuit \textbf{en série}, il n'y a qu'un seul chemin pour le courant.\par\vspace{2pt}
+\begin{tabular}{@{}ll@{}}
+Courant : & $I_T=I_1=I_2=I_3$ \quad (le même partout)\\
+Tension (loi des tensions de Kirchhoff) : & $\Delta V_T=\Delta V_1+\Delta V_2+\Delta V_3$\\
+Résistance équivalente : & $R_T=R_1+R_2+R_3$\\
+\end{tabular}\par\vspace{2pt}
+Pour chaque résistance : $\Delta V_n=I R_n$. La plus grande résistance reçoit la plus grande tension.\par
+Inconvénient : si un élément brûle (circuit ouvert), tout le circuit s'arrête.
+\end{aretenir}
+
+\begin{exemple}[Trois résistances en série]
+Une source de $24$ V alimente en série des résistances de $2{,}0\ \Omega$, $4{,}0\ \Omega$ et $6{,}0\ \Omega$. Calcule : a) la résistance équivalente ; b) le courant ; c) la tension aux bornes de chaque résistance.
+\rep{60pt}{a) $R_T=2{,}0+4{,}0+6{,}0=12\ \Omega$ \quad b) $I=\dfrac{24}{12}=2{,}0$ A\par
+c) $\Delta V_1=2{,}0(2{,}0)=4{,}0$ V ; $\Delta V_2=8{,}0$ V ; $\Delta V_3=12$ V \quad (vérification : $4+8+12=24$ V)}
+\end{exemple}
+
+\begin{exemple}[Trouver une résistance inconnue]
+Une ampoule de $8{,}0\ \Omega$ et une résistance inconnue sont en série sur une pile de $9{,}0$ V. Le courant est de $0{,}50$ A. Quelle est la résistance inconnue ? Quelle est la tension aux bornes de l'ampoule ?
+\rep{45pt}{$R_T=\dfrac{9{,}0}{0{,}50}=18\ \Omega$ \ $\Rightarrow$ \ $R_x=18-8{,}0=10\ \Omega$ \qquad $\Delta V_{ampoule}=0{,}50(8{,}0)=4{,}0$ V}
+\end{exemple}
+
+\end{document}

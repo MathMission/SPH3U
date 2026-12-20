@@ -1,0 +1,43 @@
+\documentclass{mmebernatchez}
+\lecon{5.8}\titrelecon{Le magnétisme}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La loi du magnétisme}
+
+\begin{aretenir}
+Tout aimant possède deux pôles : un pôle \textbf{nord} (N) et un pôle \textbf{sud} (S). On ne peut pas les séparer : un aimant coupé en deux donne deux aimants complets.\par
+\textbf{Loi du magnétisme :} les pôles de même nom se repoussent ; les pôles de noms contraires s'attirent.\par
+Les matériaux \textbf{ferromagnétiques} (fer, nickel, cobalt) sont attirés par les aimants et peuvent s'aimanter.
+\end{aretenir}
+
+\partie{B}{Le champ magnétique}
+
+\begin{aretenir}
+Un aimant crée autour de lui un \textbf{champ magnétique}, qu'on représente par des \textbf{lignes de champ} :\par
+\quad elles sortent du pôle N et entrent dans le pôle S (à l'extérieur de l'aimant) ; elles ne se croisent jamais ;\par
+\quad plus elles sont rapprochées, plus le champ est intense (près des pôles).\par
+Une boussole s'aligne sur les lignes de champ ; son pôle N indique le sens du champ.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\fill[reponse!70] (-1.2,-0.3) rectangle (0,0.3); \fill[bleu!70] (0,-0.3) rectangle (1.2,0.3);
+\node[white,font=\bfseries\small] at (-0.6,0) {S}; \node[white,font=\bfseries\small] at (0.6,0) {N};
+\foreach \h in {0.6,1.1,1.7} {
+ \draw[sarcelle,thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}] (1.2,0.15) .. controls (1.2+\h,0.3+1.6*\h) and (-1.2-\h,0.3+1.6*\h) .. (-1.2,0.15);
+ \draw[sarcelle,thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}] (1.2,-0.15) .. controls (1.2+\h,-0.3-1.6*\h) and (-1.2-\h,-0.3-1.6*\h) .. (-1.2,-0.15);}
+\draw[sarcelle,thick,->] (1.2,0)--(2.6,0); \draw[sarcelle,thick,->] (-2.6,0)--(-1.2,0);
+\end{tikzpicture}
+\end{center}
+
+\begin{aretenir}[Le champ magnétique terrestre]
+La Terre se comporte comme un gros aimant. Le pôle N d'une boussole pointe vers le pôle Nord géographique, qui est donc… un pôle \textbf{sud} magnétique ! Le champ terrestre nous protège des particules chargées du vent solaire (aurores boréales).
+\end{aretenir}
+
+\partie{C}{La théorie des domaines}
+
+\begin{aretenir}
+Un matériau ferromagnétique contient de petites régions, les \textbf{domaines}, qui se comportent comme de minuscules aimants. Dans un clou ordinaire, ils sont orientés au hasard. Près d'un aimant, ils s'alignent : le clou devient un aimant. La chaleur ou un choc peut désorganiser les domaines et désaimanter l'objet.
+\end{aretenir}
+
+\end{document}

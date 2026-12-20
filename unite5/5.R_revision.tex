@@ -1,0 +1,51 @@
+\documentclass{mmebernatchez}
+\lecon{5.R}\titrelecon{Révision — Électricité et magnétisme}\typedoc{Révision}
+\begin{document}
+Utilise $e=1{,}60\times10^{-19}$ C et le courant conventionnel.
+
+\begin{question}Une calculatrice fonctionne sous $3{,}0$ V avec un courant de $0{,}50$ mA pendant $2{,}0$ h. Calcule : a) la charge ; b) le nombre d'électrons ; c) l'énergie consommée.
+\rep{40pt}{a) $Q=(5{,}0\times10^{-4})(7200)=3{,}6$ C \quad b) $\dfrac{3{,}6}{1{,}60\times10^{-19}}=2{,}25\times10^{19}$ \quad c) $E=3{,}6(3{,}0)\approx11$ J}
+\end{question}
+
+\begin{question}Analyse le circuit : une source de $30$ V alimente $R_1=5{,}0\ \Omega$ en série avec deux résistances en parallèle, $R_2=20\ \Omega$ et $R_3=20\ \Omega$. Trouve $R_T$, $I_T$, et la tension et le courant de chaque résistance.
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$30$ V] (0,2.6) to[R,l={$R_1=5{,}0\ \Omega$}] (3.4,2.6) -- (5.4,2.6);
+\draw (3.4,2.6) to[R,l_={$R_2=20\ \Omega$}] (3.4,0); \draw (5.4,2.6) to[R,l={$R_3=20\ \Omega$}] (5.4,0);
+\draw (0,0)--(5.4,0);
+\end{circuitikz}
+\end{center}
+\rep{55pt}{$R_{23}=10\ \Omega$ ; $R_T=15\ \Omega$ ; $I_T=2{,}0$ A\par
+$\Delta V_1=10$ V ; $I_1=2{,}0$ A \qquad $\Delta V_2=\Delta V_3=20$ V ; $I_2=I_3=1{,}0$ A}
+\end{question}
+
+\begin{question}Un radiateur de $1500$ W fonctionne $6{,}0$ h par jour pendant $30$ jours. a) Quel courant tire-t-il sur $120$ V ? b) Combien coûte son utilisation à $0{,}12$ \$ le kWh ?
+\rep{40pt}{a) $I=\dfrac{1500}{120}=12{,}5$ A \quad b) $E=1{,}5(6{,}0)(30)=270$ kWh ; coût $=32{,}40$ \$}
+\end{question}
+
+\begin{question}Un fil vertical transporte un courant vers le bas. Vu du haut, dans quel sens tourne le champ magnétique ? Dans quelle direction pointe une boussole placée au nord du fil ?
+\rep{40pt}{Pouce vers le bas : vu du haut, le champ tourne dans le sens horaire. Au nord du fil, le champ (horaire) pointe vers l'est.}
+\end{question}
+
+\begin{question}Un fil horizontal transporte un courant vers le sud dans un champ magnétique dirigé vers le haut. Quel est le sens de la force sur le fil ?
+\rep{30pt}{Pouce au sud, doigts vers le haut : la paume pousse vers l'ouest.}
+\end{question}
+
+\begin{question}Explique, à l'aide de la loi de Lenz, pourquoi il est plus difficile de tourner la manivelle d'une génératrice quand elle alimente une ampoule.
+\rep{40pt}{Le courant induit crée un champ qui s'oppose au mouvement de la bobine : il faut fournir plus de travail. Cette énergie devient l'énergie électrique de l'ampoule.}
+\end{question}
+
+\begin{question}Un transformateur abaisse $13\,800$ V à $240$ V. Le secondaire a $100$ spires. Combien de spires a le primaire ? Pourquoi transporte-t-on l'électricité à haute tension ?
+\rep{40pt}{$N_p=100\left(\dfrac{13\,800}{240}\right)=5750$ spires. Haute tension : courant plus faible, donc pertes $I^2R$ beaucoup plus petites.}
+\end{question}
+
+\begin{reponses}
+\item a) $3{,}6$ C \ b) $2{,}25\times10^{19}$ \ c) $11$ J
+\item $15\ \Omega$ ; $2{,}0$ A ; $10$ V ; $20$ V ; $1{,}0$ A
+\item a) $12{,}5$ A \ b) $32{,}40$ \$
+\item Horaire ; vers l'est
+\item Vers l'ouest
+\item Loi de Lenz
+\item $5750$ spires
+\end{reponses}
+\end{document}

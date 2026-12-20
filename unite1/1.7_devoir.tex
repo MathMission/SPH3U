@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{1.7}\titrelecon{L'aire sous la courbe vitesse-temps}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Calcule le déplacement représenté par chaque graphique ([E] positif).
+\begin{center}
+\begin{tikzpicture}\begin{axis}[mmeb,width=0.47\linewidth,height=4.2cm,xmin=0,xmax=13,ymin=0,ymax=24,xtick={0,2,...,12},ytick={0,10,20},xlabel={$t$ (s)},ylabel={$v$ (m/s)},title={a)},title style={font=\small}]
+\addplot[trace] coordinates {(0,20)(12,20)};\end{axis}\end{tikzpicture}\hfill
+\begin{tikzpicture}\begin{axis}[mmeb,width=0.47\linewidth,height=4.2cm,xmin=0,xmax=9,ymin=0,ymax=18,xtick={0,2,...,8},ytick={0,4,...,16},xlabel={$t$ (s)},ylabel={$v$ (m/s)},title={b)},title style={font=\small}]
+\addplot[trace] coordinates {(0,0)(8,16)};\end{axis}\end{tikzpicture}\\[4pt]
+\begin{tikzpicture}\begin{axis}[mmeb,width=0.47\linewidth,height=4.2cm,xmin=0,xmax=7,ymin=0,ymax=14,xtick={0,1,...,6},ytick={0,4,8,12},xlabel={$t$ (s)},ylabel={$v$ (m/s)},title={c)},title style={font=\small}]
+\addplot[trace] coordinates {(0,4)(6,12)};\end{axis}\end{tikzpicture}\hfill
+\begin{tikzpicture}\begin{axis}[mmeb,width=0.47\linewidth,height=4.2cm,xmin=0,xmax=11,ymin=0,ymax=12,xtick={0,2,...,10},ytick={0,5,10},xlabel={$t$ (s)},ylabel={$v$ (m/s)},title={d)},title style={font=\small}]
+\addplot[trace] coordinates {(0,10)(4,10)(10,0)};\end{axis}\end{tikzpicture}
+\end{center}
+\rep{45pt}{a) $12\times20=240$ m [E] \quad b) $\dfrac{8\times16}{2}=64$ m [E] \quad c) $\dfrac{4+12}{2}\times6=48$ m [E] \quad d) $4\times10+\dfrac{6\times10}{2}=70$ m [E]}
+\end{question}
+
+\begin{question}À $t=0$, une voiture de police immobile se fait dépasser par une voiture sport sur une route droite. La police démarre aussitôt. Le graphique montre les vitesses des deux voitures.
+\graphe{width=0.7\linewidth,height=5.2cm,xmin=0,xmax=64,ymin=0,ymax=65,xtick={0,10,...,60},ytick={0,10,...,60},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s [avant])}}{%
+\addplot[trace] coordinates {(0,0)(60,60)} node[pos=0.8,below right,font=\small] {police};
+\addplot[trace,dashed] coordinates {(0,40)(60,20)} node[pos=0.15,above,font=\small] {sport};}
+a) Montre que la police rattrape la voiture sport à $t=60$ s.\par
+b) Quelle est la vitesse moyenne de la police pendant ces $60$ s ?\par
+c) Quelle distance sépare les deux voitures à $t=30$ s ? \quad d) Quelle est l'accélération de la voiture sport ?
+\rep{90pt}{a) Police : $\dfrac{60\times60}{2}=1800$ m. \ Sport : $\dfrac{40+20}{2}\times60=1800$ m. Même déplacement : la police la rattrape.\par
+b) $\dfrac{1800}{60}=30$ m/s\par
+c) Police : $\dfrac{30\times30}{2}=450$ m ; sport : $\dfrac{40+30}{2}\times30=1050$ m. \ Écart : $600$ m.\par
+d) $\vec a=\dfrac{20-40}{60}\approx-0{,}33$ m/s$^2$ : $0{,}33$ m/s$^2$ [arrière]}
+\end{question}
+
+\begin{question}Un ascenseur part du repos, accélère pendant $2{,}0$ s jusqu'à $3{,}0$ m/s [haut], monte à vitesse constante pendant $8{,}0$ s, puis ralentit jusqu'à l'arrêt en $3{,}0$ s. Trace le graphique vitesse-temps et calcule la hauteur totale parcourue.
+\rep{55pt}{$\dfrac{2{,}0\times3{,}0}{2}+8{,}0\times3{,}0+\dfrac{3{,}0\times3{,}0}{2}=3{,}0+24+4{,}5=31{,}5\approx32$ m [haut]}
+\end{question}
+
+\begin{reponses}
+\item a) $240$ m \ b) $64$ m \ c) $48$ m \ d) $70$ m (tous [E])
+\item a) $1800$ m chacune \ b) $30$ m/s \ c) $600$ m \ d) $0{,}33$ m/s$^2$ [arrière]
+\item $32$ m [haut]
+\end{reponses}
+\end{document}

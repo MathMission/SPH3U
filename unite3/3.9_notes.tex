@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{3.9}\titrelecon{Les changements d'état et la chaleur latente}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La courbe de chauffage de l'eau}
+
+\graphe{width=0.8\linewidth,height=5.6cm,xmin=0,xmax=10,ymin=-40,ymax=140,xtick=\empty,ytick={-25,0,100,125},xlabel={chaleur ajoutée},ylabel={$T$ ($°$C)}}{%
+\addplot[trace] coordinates {(0,-25)(0.6,0)(2.2,0)(3.6,100)(8.6,100)(9.4,125)};
+\node[font=\scriptsize,align=center] at (1.4,13) {fusion}; \node[font=\scriptsize] at (6.1,112) {vaporisation};
+\node[font=\scriptsize,rotate=55] at (2.6,55) {eau liquide}; \node[font=\scriptsize] at (0.5,-33) {glace}; \node[font=\scriptsize] at (9.3,135) {vapeur}; \node[font=\scriptsize,left] at (0,0) {$0$};}
+
+\begin{aretenir}
+Pendant un \textbf{changement d'état} (fusion, vaporisation, solidification, condensation), la température reste \textbf{constante} : l'énergie sert à briser (ou à former) les liens entre les particules, pas à augmenter leur agitation.\par
+La \textbf{chaleur latente massique} $L$ est l'énergie nécessaire pour faire changer d'état $1$ kg d'une substance, à température constante :
+\[ Q=mL\qquad\qquad L\ \text{en J/kg}\]
+Eau : \ fusion $L_f=3{,}34\times10^5$ J/kg \qquad vaporisation $L_v=2{,}26\times10^6$ J/kg\par
+La même énergie est \textbf{libérée} lors du changement inverse (solidification, condensation).
+\end{aretenir}
+
+\begin{exemple}[Faire fondre de la glace]
+Quelle énergie faut-il pour faire fondre $250$ g de glace à $0\,°$C ?
+\rep{25pt}{$Q=mL_f=0{,}250(3{,}34\times10^5)\approx8{,}4\times10^4$ J}
+\end{exemple}
+
+\begin{exemple}[De l'eau à la vapeur]
+Quelle quantité de chaleur faut-il pour transformer $15{,}6$ kg d'eau à $25{,}0\,°$C en vapeur à $200\,°$C ? ($c_{vapeur}=2{,}01\times10^3$ J/(kg·°C))
+\rep{75pt}{1. Eau de $25$ à $100\,°$C : $15{,}6(4190)(75{,}0)=4{,}90\times10^6$ J\par
+2. Vaporisation : $15{,}6(2{,}26\times10^6)=3{,}53\times10^7$ J\par
+3. Vapeur de $100$ à $200\,°$C : $15{,}6(2010)(100)=3{,}14\times10^6$ J\par
+Total : $\approx4{,}33\times10^7$ J}
+\end{exemple}
+
+\begin{exemple}[Pourquoi la vapeur brûle-t-elle autant ?]
+Explique pourquoi une brûlure par la vapeur à $100\,°$C est plus grave qu'une brûlure par l'eau à $100\,°$C.
+\rep{35pt}{En se condensant sur la peau, la vapeur libère sa chaleur latente ($2{,}26\times10^6$ J/kg) en plus de la chaleur de l'eau chaude.}
+\end{exemple}
+
+\end{document}

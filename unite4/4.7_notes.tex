@@ -1,0 +1,26 @@
+\documentclass{mmebernatchez}
+\lecon{4.7}\titrelecon{Les battements}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}
+Quand deux sons de fréquences \textbf{légèrement différentes} sont émis en même temps, ils interfèrent de façon tantôt constructive, tantôt destructive. On entend un son dont l'intensité augmente et diminue régulièrement : ce sont des \textbf{battements}.\par
+La \textbf{fréquence des battements} est la différence des deux fréquences :
+\[ f_b=|f_1-f_2|\]
+\end{aretenir}
+
+\graphe{width=0.9\linewidth,height=4.4cm,xmin=0,xmax=1,ymin=-2.4,ymax=2.4,xtick=\empty,ytick=\empty,xlabel={$t$},ylabel={}}{%
+\addplot[trace,line width=0.7pt,domain=0:1,samples=600] {sin(deg(2*pi*40*x))+sin(deg(2*pi*44*x))};
+\addplot[reponse,dashed,domain=0:1,samples=200] {2*abs(cos(deg(2*pi*2*x)))};}
+\begin{center}\small Deux ondes de fréquences voisines et leur somme : l'amplitude varie lentement (enveloppe en pointillé).\end{center}
+
+\begin{exemple}[Deux diapasons]
+Un diapason de $256$ Hz et un second diapason vibrent ensemble. On entend $20$ battements en $4{,}0$ s. Quelles sont les fréquences possibles du second diapason ?
+\rep{35pt}{$f_b=\dfrac{20}{4{,}0}=5{,}0$ Hz \qquad $f_2=256\pm5=251$ Hz ou $261$ Hz}
+\end{exemple}
+
+\begin{exemple}[Accorder une guitare]
+Une guitariste joue une corde en même temps qu'une note de référence de $440$ Hz. Elle entend $3$ battements par seconde. Quand elle tend un peu la corde, les battements deviennent plus rapides. Quelle est la fréquence de la corde ? Que doit-elle faire ?
+\rep{55pt}{Avant : $f=443$ Hz ou $437$ Hz. Tendre la corde augmente sa fréquence ; comme les battements accélèrent, la différence augmente : la corde était déjà trop haute, à $443$ Hz. Elle doit la détendre jusqu'à ce que les battements disparaissent.}
+\end{exemple}
+
+\end{document}

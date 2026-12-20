@@ -1,0 +1,58 @@
+\documentclass{mmebernatchez}
+\lecon{1.4}\titrelecon{Vitesse moyenne et vitesse instantanée}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+Un objet ne se déplace pas toujours à vitesse constante : il accélère, ralentit, change de direction. Son graphique position-temps est alors une \textbf{courbe}.
+
+\partie{A}{La vitesse vectorielle moyenne : la sécante}
+
+\begin{aretenir}
+La vitesse vectorielle moyenne sur un intervalle est la \textbf{pente de la sécante}, la droite qui relie les deux points de la courbe aux extrémités de l'intervalle : \qquad $\vec v_{moy}=\dfrac{\vec d_2-\vec d_1}{t_2-t_1}$
+\end{aretenir}
+
+\begin{exemple}[Le chien qui accélère]
+Le graphique représente un chien qui court le long d'une clôture.
+\graphe{width=0.66\linewidth,height=6cm,xmin=0,xmax=10.5,ymin=0,ymax=52,xtick={0,1,...,10},ytick={0,5,...,50},xlabel={$t$ (s)},ylabel={$\vec d$ (m [E])},yticklabel style={font=\scriptsize}}{%
+\addplot[trace,domain=0:10,samples=60] {0.5*x^2};
+\ifenseignant
+\addplot[reponse,thick,dashed] coordinates {(2,2)(8,32)};
+\addplot[reponse,thick] coordinates {(3,0)(10,42)};
+\pointrep{(6,18)}
+\fi}
+a) Calcule la vitesse vectorielle moyenne entre $2{,}0$ s et $8{,}0$ s (trace la sécante).
+\rep{40pt}{$\vec v_{moy}=\dfrac{32-2}{8{,}0-2{,}0}=\dfrac{30}{6{,}0}=5{,}0$ m/s [E] \quad (sécante en pointillé)}
+\end{exemple}
+
+\partie{B}{La vitesse vectorielle instantanée : la tangente}
+
+\begin{aretenir}
+La vitesse vectorielle \textbf{instantanée} est la vitesse à un instant précis. C'est la \textbf{pente de la tangente} à la courbe en ce point : la droite qui touche la courbe en un seul point, sans la traverser.\par
+Pour calculer la pente de la tangente, on choisit deux points \textbf{éloignés sur la tangente} (pas sur la courbe).
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[x=0.75cm,y=0.75cm]
+\foreach \dx/\lab/\sl in {0/Trop peu inclinée/0.45, 5.2/Bonne inclinaison/1, 10.4/Trop inclinée/1.8}{
+  \begin{scope}[xshift=\dx cm]
+  \draw[bleu,line width=1.2pt,domain=0:3.2,samples=30] plot (\x,{0.3*\x*\x});
+  \fill[encre] (2,1.2) circle (2pt);
+  \draw[reponse!80!black,thick] ({2-1.6},{1.2-1.6*1.2*\sl}) -- ({2+1.6},{1.2+1.6*1.2*\sl});
+  \node[font=\small] at (1.6,-1.6) {\lab};
+  \end{scope}}
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Suite du chien]
+b) Trace la tangente à $t=6{,}0$ s et détermine la vitesse vectorielle instantanée du chien à cet instant.
+\rep{45pt}{Deux points sur la tangente : $(3{,}0\ \text{s}\,;\,0\ \text{m})$ et $(10{,}0\ \text{s}\,;\,42\ \text{m})$\par
+$\vec v=\dfrac{42-0}{10{,}0-3{,}0}=6{,}0$ m/s [E]}
+c) Le chien va-t-il plus vite à $2$ s ou à $8$ s ? Comment le vois-tu sur le graphique ?
+\rep{35pt}{À $8$ s : la courbe est plus inclinée (la tangente a une plus grande pente). Le chien accélère.}
+\end{exemple}
+
+\begin{aretenir}[À retenir — lire une courbe]
+La courbe devient plus inclinée : l'objet accélère. \ Elle s'aplatit : il ralentit.\par
+Au sommet (ou au creux) d'une courbe, la tangente est horizontale : la vitesse est \textbf{nulle} et l'objet change de direction.
+\end{aretenir}
+
+\end{document}

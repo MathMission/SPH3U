@@ -1,0 +1,45 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{La charge et le courant électrique}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{La charge électrique}
+
+\begin{aretenir}
+La matière contient des charges : les protons ($+$) et les électrons ($-$). Les charges de même signe se repoussent ; les charges de signes contraires s'attirent.\par
+La charge $Q$ se mesure en \textbf{coulombs} (C). La charge d'un électron est $e=1{,}60\times10^{-19}$ C : il faut $6{,}25\times10^{18}$ électrons pour former $1$ C.\par
+Nombre d'électrons : \quad $N=\dfrac{Q}{e}$
+\end{aretenir}
+
+\partie{B}{Le courant électrique}
+
+\begin{aretenir}
+Le \textbf{courant électrique} $I$ est le débit de charge, c'est-à-dire la quantité de charge qui passe en un point d'un circuit par seconde :
+\[ I=\frac{Q}{\Delta t}\qquad\text{unité : l'ampère (A)},\quad 1\ \text{A}=1\ \text{C/s}\]
+Dans un fil métallique, ce sont les \textbf{électrons} qui se déplacent, de la borne $-$ vers la borne $+$ de la source.\par
+Par convention historique, le \textbf{courant conventionnel} va de la borne $+$ vers la borne $-$ (sens d'un déplacement de charges positives). Dans ce cours, on utilise le courant conventionnel.\par
+Un courant ne circule que dans un \textbf{circuit fermé}. On le mesure avec un \textbf{ampèremètre} branché \textbf{en série}.
+\end{aretenir}
+
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=source] (0,2.4) to[rmeter,t=A,l=ampèremètre] (3.5,2.4) to[lamp,l=ampoule] (3.5,0) -- (0,0);
+\draw[->,reponse!80!black,thick] (0.6,2.0)--(1.6,2.0) node[below,font=\small,align=center] {$I$ conventionnel};
+\end{circuitikz}
+\end{center}
+
+\begin{exemple}[Une ampoule]
+Une charge de $45$ C traverse une ampoule en $1{,}5$ min. Quel est le courant ? Combien d'électrons passent ?
+\rep{40pt}{$I=\dfrac{45}{90}=0{,}50$ A \qquad $N=\dfrac{45}{1{,}60\times10^{-19}}\approx2{,}8\times10^{20}$ électrons}
+\end{exemple}
+
+\begin{exemple}[La foudre]
+Un éclair transfère $30$ C en $25\ \mu$s. Quel est le courant moyen ?
+\rep{30pt}{$I=\dfrac{30}{25\times10^{-6}}=1{,}2\times10^6$ A}
+\end{exemple}
+
+\begin{exemple}[Trouver le temps]
+Un courant de $2{,}0$ A traverse un fil. Combien de temps faut-il pour qu'une charge de $600$ C passe ?
+\rep{30pt}{$\Delta t=\dfrac{Q}{I}=\dfrac{600}{2{,}0}=300$ s $=5{,}0$ min}
+\end{exemple}
+
+\end{document}

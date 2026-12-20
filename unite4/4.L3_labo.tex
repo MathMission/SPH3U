@@ -1,0 +1,63 @@
+\documentclass{mmebernatchez}
+\lecon{4.L3}\titrelecon{La fréquence des battements}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Trouver la relation entre la fréquence des battements et la différence de fréquence de deux sons émis en même temps.
+
+\rubrique{Matériel}
+Générateur de deux sons (GLX, deux haut-parleurs ou application à deux canaux), chronomètre.
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Règle le canal droit à $440{,}0$ Hz et le canal gauche à $441{,}0$ Hz. Fais jouer les deux sons en même temps.
+\item Écoute les battements. Mesure le temps de \textbf{dix} battements (plus précis qu'un seul).
+\item Recommence avec le canal gauche à $441{,}2$ ; $441{,}4$ ; $441{,}6$ ; $441{,}8$ et $442{,}0$ Hz.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$f$ gauche (Hz) & $f$ droite (Hz) & Différence (Hz) & Temps de 10 batt. (s) & Période (s) & $f_b$ (Hz)\\\hline
+$441{,}0$ & $440{,}0$ & \cel{1,0} & \cel{10,05} & \cel{1,01} & \cel{0,99}\\\hline
+$441{,}2$ & $440{,}0$ & \cel{1,2} & \cel{8,31} & \cel{0,83} & \cel{1,2}\\\hline
+$441{,}4$ & $440{,}0$ & \cel{1,4} & \cel{7,18} & \cel{0,72} & \cel{1,4}\\\hline
+$441{,}6$ & $440{,}0$ & \cel{1,6} & \cel{6,22} & \cel{0,62} & \cel{1,6}\\\hline
+$441{,}8$ & $440{,}0$ & \cel{1,8} & \cel{5,58} & \cel{0,56} & \cel{1,8}\\\hline
+$442{,}0$ & $440{,}0$ & \cel{2,0} & \cel{5,03} & \cel{0,50} & \cel{2,0}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Trace le graphique de la fréquence des battements en fonction de la différence de fréquence.
+\grillegraphe{width=0.55\linewidth,height=4.8cm,xmin=0,xmax=2.2,ymin=0,ymax=2.2,xtick={0,0.5,...,2},ytick={0,0.5,...,2},xlabel={$|f_1-f_2|$ (Hz)},ylabel={$f_b$ (Hz)}}{%
+\addplot[reponse,thick,domain=0:2.1] {x};
+\pointrep{(1,0.99)}\pointrep{(1.2,1.2)}\pointrep{(1.4,1.4)}\pointrep{(1.6,1.6)}\pointrep{(1.8,1.8)}\pointrep{(2,2)}}
+\end{question}
+
+\begin{question}Quelle relation existe-t-il entre la différence des deux fréquences et la fréquence des battements ? Quelle est la pente du graphique ?
+\rep{35pt}{La fréquence des battements est égale à la différence des fréquences : $f_b=|f_1-f_2|$. La pente est de $1$.}
+\end{question}
+
+\begin{question}Pourquoi les battements deviennent-ils difficiles à compter quand la différence dépasse environ $10$ Hz ?
+\rep{30pt}{Ils sont trop rapides : l'oreille ne distingue plus les variations d'intensité ; on entend plutôt un son « rugueux ».}
+\end{question}
+
+\begin{question}Explique comment un musicien utilise les battements pour accorder son instrument.
+\rep{35pt}{Il joue sa note avec une note de référence et ajuste la tension de la corde jusqu'à ce que les battements ralentissent puis disparaissent ($f_b=0$ : les fréquences sont égales).}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole, but & /2\\\hline
+Tableau (unités, chiffres significatifs) & /6\\\hline
+Graphique & /4\\\hline
+Questions d'analyse & /6\\\hline
+\textbf{Total} & \textbf{/18}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Protocole de M. Dicaire (inspiré de PASCO). Les temps en rouge sont des valeurs types. Avec deux diapasons identiques, on peut aussi ajouter de la pâte à modeler sur une branche pour créer des battements.
+\end{noteprof}
+\fi
+\end{document}

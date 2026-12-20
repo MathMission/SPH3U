@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{1.5}\titrelecon{Les graphiques vitesse-temps}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{Du graphique position-temps au graphique vitesse-temps}
+
+\begin{aretenir}
+La pente de chaque segment d'un graphique position-temps donne la vitesse vectorielle pendant ce segment.\par
+On reporte ces vitesses sur un graphique \textbf{vitesse vectorielle-temps} ($\vec v$ en $y$, $t$ en $x$).\par
+Un mouvement uniforme donne un \textbf{segment horizontal} sur le graphique vitesse-temps.
+\end{aretenir}
+
+\begin{exemple}[Retour sur la coureuse (leçon 1.3)]
+Les vitesses vectorielles trouvées étaient : A : $5{,}0$ m/s [N] ($0$–$100$ s) ; B : $2{,}5$ m/s [N] ($100$–$200$ s) ; C : $0$ ($200$–$300$ s) ; D : $2{,}5$ m/s [S] ($300$–$500$ s). Trace le graphique vitesse-temps ([N] positif).
+\grillegraphe{width=0.7\linewidth,height=5.4cm,xmin=0,xmax=520,ymin=-3.5,ymax=6,xtick={0,100,...,500},ytick={-3,-2,...,5},xlabel={$t$ (s)},ylabel={$\vec v$ (m/s [N])}}{%
+\addplot[reponse,line width=1.3pt] coordinates {(0,5)(100,5)};
+\addplot[reponse,line width=1.3pt] coordinates {(100,2.5)(200,2.5)};
+\addplot[reponse,line width=1.3pt] coordinates {(200,0)(300,0)};
+\addplot[reponse,line width=1.3pt] coordinates {(300,-2.5)(500,-2.5)};}
+\end{exemple}
+
+\partie{B}{L'aire sous la courbe donne le déplacement}
+
+\begin{aretenir}
+Sur un graphique vitesse-temps, l'\textbf{aire} entre la courbe et l'axe du temps donne le \textbf{déplacement} :\par
+\qquad rectangle : $\Delta\vec d=\vec v\,\Delta t$ \qquad (aire au-dessus de l'axe : positive ; sous l'axe : négative)
+\end{aretenir}
+
+\begin{exemple}[Vérifier avec les aires]
+Utilise le graphique de l'exemple 1 pour calculer le déplacement de la coureuse pendant chaque segment, puis son déplacement total. Compare avec la leçon 1.3.
+\rep{70pt}{A : $5{,}0\times100=500$ m \quad B : $2{,}5\times100=250$ m \quad C : $0$ \quad D : $-2{,}5\times200=-500$ m\par
+Total : $500+250+0-500=250$ m [N], la même réponse qu'avec le graphique position-temps.\par
+La distance totale est la somme des aires sans tenir compte du signe : $1250$ m.}
+\end{exemple}
+
+\begin{exemple}[Du graphique vitesse-temps à la position]
+Un vélo roule à $6{,}0$ m/s [E] pendant $10$ s, s'arrête $5{,}0$ s, puis roule à $3{,}0$ m/s [O] pendant $10$ s. Il part de l'origine. Quelle est sa position finale ?
+\rep{45pt}{$\Delta\vec d=6{,}0(10)+0+(-3{,}0)(10)=60-30=+30$ m. Position finale : $30$ m [E].}
+\end{exemple}
+
+\end{document}

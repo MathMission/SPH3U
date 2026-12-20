@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{5.6}\titrelecon{Les circuits mixtes}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Analyse le circuit et complète le tableau.
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$24$ V] (0,2.6) to[R,l={$R_1=2{,}0\ \Omega$}] (3.4,2.6) -- (5.4,2.6);
+\draw (3.4,2.6) to[R,l_={$R_2=6{,}0\ \Omega$}] (3.4,0); \draw (5.4,2.6) to[R,l={$R_3=3{,}0\ \Omega$}] (5.4,0);
+\draw (3.4,0) to[R,l={$R_4=4{,}0\ \Omega$}] (0,0); \draw (3.4,0)--(5.4,0);
+\end{circuitikz}
+\end{center}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|}\hline
+\rowcolor{papier} & $R$ ($\Omega$) & $\Delta V$ (V) & $I$ (A)\\\hline
+$R_1$ & $2{,}0$ & \cel{6,0} & \cel{3,0}\\\hline
+$R_2$ & $6{,}0$ & \cel{6,0} & \cel{1,0}\\\hline
+$R_3$ & $3{,}0$ & \cel{6,0} & \cel{2,0}\\\hline
+$R_4$ & $4{,}0$ & \cel{12} & \cel{3,0}\\\hline
+Total & \cel{8,0} & $24$ & \cel{3,0}\\\hline
+\end{tabular}\end{center}
+\rep{30pt}{$R_{23}=2{,}0\ \Omega$ ; $R_T=2{,}0+2{,}0+4{,}0=8{,}0\ \Omega$ ; $I_T=3{,}0$ A}
+\end{question}
+
+\begin{question}Analyse le circuit : deux branches en parallèle sur une source de $18$ V. La branche A contient $R_1=3{,}0\ \Omega$ et $R_2=6{,}0\ \Omega$ en série ; la branche B contient $R_3=9{,}0\ \Omega$. Trouve $R_T$, $I_T$, le courant dans chaque branche et la tension aux bornes de chaque résistance.
+\rep{70pt}{$R_A=9{,}0\ \Omega$ ; $R_B=9{,}0\ \Omega$ ; $R_T=4{,}5\ \Omega$ ; $I_T=4{,}0$ A\par
+$I_A=\dfrac{18}{9{,}0}=2{,}0$ A ; $I_B=2{,}0$ A\par
+$\Delta V_1=6{,}0$ V ; $\Delta V_2=12$ V ; $\Delta V_3=18$ V}
+\end{question}
+
+\begin{question}Dans le circuit de l'exemple 1 des notes, on retire $R_3$ (la branche est ouverte). Que deviennent $R_T$, $I_T$ et $\Delta V_1$ ?
+\rep{40pt}{$R_T=4{,}0+6{,}0=10\ \Omega$ ; $I_T=1{,}2$ A ; $\Delta V_1=4{,}8$ V (plus petit qu'avant).}
+\end{question}
+
+\begin{reponses}
+\item $R_T=8{,}0\ \Omega$ ; $I_T=3{,}0$ A ; $6{,}0$/$6{,}0$/$6{,}0$/$12$ V
+\item $4{,}5\ \Omega$ ; $4{,}0$ A ; $2{,}0$ A chacune ; $6{,}0$, $12$, $18$ V
+\item $10\ \Omega$ ; $1{,}2$ A ; $4{,}8$ V
+\end{reponses}
+\end{document}

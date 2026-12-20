@@ -1,0 +1,42 @@
+\documentclass{mmebernatchez}
+\lecon{4.3}\titrelecon{Les ondes stationnaires et la résonance}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\partie{A}{Les ondes stationnaires}
+
+\begin{aretenir}
+Quand deux ondes de même fréquence et de même amplitude voyagent en sens opposés (une onde et sa réflexion), elles produisent une \textbf{onde stationnaire} : le motif ne se déplace pas.\par
+\textbf{Nœuds} (N) : points toujours immobiles (interférence destructive). \quad \textbf{Ventres} (V) : points de vibration maximale.\par
+La distance entre deux nœuds voisins est de $\dfrac{\lambda}{2}$.\par
+Une corde fixée aux deux bouts, de longueur $L$, vibre seulement si : \quad $L=n\dfrac{\lambda}{2}$ \quad ($n=1,2,3,\dots$)
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[x=0.75cm,y=0.75cm]
+\draw[encre!40] (0,0)--(12,0);
+\foreach \s in {1,-1} \draw[bleu,line width=1.2pt,domain=0:12,samples=100] plot (\x,{\s*1.1*sin(45*\x)});
+\foreach \x in {0,4,8,12} {\fill[encre] (\x,0) circle (2.3pt); \node[below=3pt,font=\small] at (\x,0) {N};}
+\foreach \x in {2,6,10} \node[font=\small] at (\x,1.55) {V};
+\draw[<->,reponse!80!black,thick] (0,-1.7)--(4,-1.7) node[midway,below,font=\small] {$\lambda/2$};
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Une corde qui vibre]
+Une corde de $1{,}2$ m vibre en formant 3 fuseaux (boucles). La fréquence est de $60$ Hz.\par
+a) Quelle est la longueur d'onde ? \quad b) Quelle est la vitesse des ondes dans la corde ?
+\rep{45pt}{a) $3\cdot\dfrac{\lambda}2=1{,}2$ \ $\Rightarrow$ \ $\lambda=0{,}80$ m \quad b) $v=f\lambda=60(0{,}80)=48$ m/s}
+\end{exemple}
+
+\begin{exemple}[Distance entre les nœuds]
+Dans une onde stationnaire, la distance entre deux nœuds voisins est de $10$ cm. La vitesse de l'onde est de $6{,}0\times10^2$ cm/s. Trouve la longueur d'onde et la fréquence.
+\rep{35pt}{$\lambda=2(10)=20$ cm \qquad $f=\dfrac{600}{20}=30$ Hz}
+\end{exemple}
+
+\partie{B}{La résonance}
+
+\begin{aretenir}
+Chaque objet possède une ou des \textbf{fréquences naturelles} de vibration. Si on lui applique des poussées périodiques à sa fréquence naturelle, l'amplitude de sa vibration augmente beaucoup : c'est la \textbf{résonance}.\par
+Exemples : pousser une balançoire au bon rythme ; un verre de cristal qui se brise sous une note précise ; le pont de Tacoma (1940), mis en vibration par le vent.
+\end{aretenir}
+
+\end{document}

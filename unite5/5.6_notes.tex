@@ -1,0 +1,37 @@
+\documentclass{mmebernatchez}
+\lecon{5.6}\titrelecon{Les circuits mixtes}\typedoc{Notes de cours}\credit{François Dicaire}
+\begin{document}
+
+\begin{aretenir}[Méthode]
+Un circuit mixte combine des parties en série et en parallèle.\par
+1. Remplace chaque groupe en parallèle par sa résistance équivalente. \ 2. Additionne les résistances en série pour obtenir $R_T$.\par
+3. Calcule $I_T=\dfrac{\Delta V_T}{R_T}$. \ 4. « Remonte » le circuit avec la loi d'Ohm et les lois de Kirchhoff. \ 5. Vérifie : les tensions d'une boucle s'additionnent à $\Delta V_T$ ; les courants qui entrent dans un nœud égalent ceux qui en sortent.
+\end{aretenir}
+
+\begin{exemple}[Un circuit mixte]
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$12$ V] (0,2.6) to[R,l={$R_1=4{,}0\ \Omega$}] (3.4,2.6) -- (5.4,2.6);
+\draw (3.4,2.6) to[R,l_={$R_2=6{,}0\ \Omega$}] (3.4,0); \draw (5.4,2.6) to[R,l={$R_3=12\ \Omega$}] (5.4,0);
+\draw (0,0)--(5.4,0);
+\end{circuitikz}
+\end{center}
+Calcule $R_T$, $I_T$, puis la tension et le courant de chaque résistance.
+\rep{85pt}{Parallèle : $\dfrac1{R_{23}}=\dfrac16+\dfrac1{12}$ : $R_{23}=4{,}0\ \Omega$ \qquad $R_T=4{,}0+4{,}0=8{,}0\ \Omega$ \qquad $I_T=\dfrac{12}{8{,}0}=1{,}5$ A\par
+$R_1$ : $I_1=1{,}5$ A ; $\Delta V_1=1{,}5(4{,}0)=6{,}0$ V\par
+Parallèle : $\Delta V_2=\Delta V_3=12-6{,}0=6{,}0$ V ; $I_2=\dfrac{6{,}0}{6{,}0}=1{,}0$ A ; $I_3=\dfrac{6{,}0}{12}=0{,}50$ A \ ($1{,}0+0{,}50=1{,}5$ A \checkmark)}
+\end{exemple}
+
+\begin{exemple}[Un tableau d'analyse]
+Résume les résultats de l'exemple 1 dans un tableau.
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|}\hline
+\rowcolor{papier} & $R$ ($\Omega$) & $\Delta V$ (V) & $I$ (A)\\\hline
+$R_1$ & $4{,}0$ & \cel{6,0} & \cel{1,5}\\\hline
+$R_2$ & $6{,}0$ & \cel{6,0} & \cel{1,0}\\\hline
+$R_3$ & $12$ & \cel{6,0} & \cel{0,50}\\\hline
+Total & \cel{8,0} & $12$ & \cel{1,5}\\\hline
+\end{tabular}\end{center}
+\end{exemple}
+
+\end{document}

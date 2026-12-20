@@ -1,0 +1,66 @@
+\documentclass{mmebernatchez}
+\lecon{2.L2}\titrelecon{Le coefficient de frottement}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Trouver le coefficient de frottement cinétique entre un bloc de bois et une surface horizontale lisse.
+
+\rubrique{Matériel}
+Balance, sonde de force (ou dynamomètre), bloc de bois avec crochet, masses de $200$ g, planche.
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Mesure la masse du bloc. Place la planche à l'horizontale.
+\item Tiens la sonde à l'horizontale et mesure la force qu'il faut pour tirer le bloc à \textbf{vitesse constante}.
+\item Recommence en ajoutant $200$ g, $400$ g, $600$ g, $800$ g puis $1000$ g sur le bloc.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|}\hline
+\rowcolor{papier}Masse totale (kg) & Poids $F_g=mg$ (N) & Force appliquée (N)\\\hline
+\cel{0,300} & \cel{2,94} & \cel{0,75}\\\hline
+\cel{0,500} & \cel{4,90} & \cel{1,20}\\\hline
+\cel{0,700} & \cel{6,86} & \cel{1,74}\\\hline
+\cel{0,900} & \cel{8,82} & \cel{2,22}\\\hline
+\cel{1,100} & \cel{10,78} & \cel{2,68}\\\hline
+\cel{1,300} & \cel{12,74} & \cel{3,20}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Fais le schéma des forces qui agissent sur le bloc tiré à vitesse constante. Indique les forces qui s'annulent.
+\rep{55pt}{$\vec F_g$ [bas] et $\vec F_N$ [haut] s'annulent ; $\vec F_{app}$ [avant] et $\vec F_f$ [arrière] s'annulent (vitesse constante : $\vec F_{net}=0$).}
+\end{question}
+
+\begin{question}Trace le graphique de la force appliquée en fonction du poids.
+\grillegraphe{width=0.62\linewidth,height=5cm,xmin=0,xmax=14,ymin=0,ymax=3.6,xtick={0,2,...,14},ytick={0,0.5,...,3.5},xlabel={$F_g$ (N)},ylabel={$F_{app}$ (N)}}{%
+\addplot[reponse,thick,domain=0:13.5] {0.25*x};
+\pointrep{(2.94,0.75)}\pointrep{(4.9,1.2)}\pointrep{(6.86,1.74)}\pointrep{(8.82,2.22)}\pointrep{(10.78,2.68)}\pointrep{(12.74,3.2)}}
+\end{question}
+
+\begin{question}Calcule le coefficient de frottement cinétique à partir du graphique. Explique ton raisonnement.
+\rep{45pt}{$F_{app}=F_f=\mu_cF_N=\mu_cF_g$ : la pente du graphique est $\mu_c$.\par
+Pente $\approx\dfrac{3{,}20-0{,}75}{12{,}74-2{,}94}\approx0{,}25$}
+\end{question}
+
+\begin{question}Compare les forces de frottement pour les différentes masses. Tes résultats concordent-ils avec la théorie ?
+\rep{40pt}{Le frottement augmente proportionnellement au poids (droite passant près de l'origine) : quand la masse double, la force de frottement double. Cela concorde avec $F_f=\mu_cF_N$.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole avec brouillon, but & /2\\\hline
+Tableau (titre, en-têtes, incertitudes) & /4\\\hline
+Graphique (titre, axes, échelle, droite) & /4\\\hline
+Schéma des forces (forces équivalentes) & /2\\\hline
+Coefficient (pente, explications) & /4\\\hline
+Comparaison avec la théorie & /2\\\hline
+\textbf{Total} & \textbf{/18}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Grille reprise de M. Dicaire. Les données en rouge sont des valeurs types ($m_{bloc}=0{,}300$ kg, $\mu_c\approx0{,}25$). Insister sur la vitesse constante : le pic au démarrage correspond au frottement statique.
+\end{noteprof}
+\fi
+\end{document}

@@ -1,0 +1,37 @@
+\documentclass{mmebernatchez}
+\lecon{5.4}\titrelecon{Les circuits en série}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Quelle est la résistance équivalente de résistances de $10\ \Omega$, $20\ \Omega$ et $30\ \Omega$ en série ? Et de trois résistances de $20\ \Omega$ en série ?
+\rep{25pt}{$60\ \Omega$ \quad ; \quad $60\ \Omega$}
+\end{question}
+
+\begin{question}Analyse le circuit : trouve $R_T$, $I$ et la tension aux bornes de chaque résistance.
+\begin{center}
+\begin{circuitikz}
+\draw (0,0) to[battery1,l=$12$ V] (0,2.4) to[R,l=$5{,}0\ \Omega$] (3,2.4) to[R,l=$15\ \Omega$] (3,0) -- (0,0);
+\end{circuitikz}
+\end{center}
+\rep{40pt}{$R_T=20\ \Omega$ \quad $I=0{,}60$ A \quad $\Delta V_1=3{,}0$ V \quad $\Delta V_2=9{,}0$ V}
+\end{question}
+
+\begin{question}Une guirlande de Noël comporte $40$ ampoules identiques en série, branchée sur $120$ V. Le courant est de $0{,}25$ A. a) Quelle est la tension aux bornes de chaque ampoule ? b) Quelle est la résistance de chaque ampoule ? c) Que se passe-t-il si une ampoule grille ?
+\rep{45pt}{a) $\dfrac{120}{40}=3{,}0$ V \quad b) $\dfrac{3{,}0}{0{,}25}=12\ \Omega$ \quad c) Le circuit est ouvert : toutes les ampoules s'éteignent.}
+\end{question}
+
+\begin{question}Trois résistances en série sur une source de $18$ V : $R_1=2{,}0\ \Omega$, $R_2=4{,}0\ \Omega$ et $R_3$ inconnue. La tension aux bornes de $R_1$ est de $3{,}0$ V. Trouve $I$, $\Delta V_2$, $\Delta V_3$ et $R_3$.
+\rep{45pt}{$I=\dfrac{3{,}0}{2{,}0}=1{,}5$ A \quad $\Delta V_2=6{,}0$ V \quad $\Delta V_3=18-3{,}0-6{,}0=9{,}0$ V \quad $R_3=\dfrac{9{,}0}{1{,}5}=6{,}0\ \Omega$}
+\end{question}
+
+\begin{question}Si on ajoute une quatrième résistance en série dans un circuit, que deviennent la résistance équivalente et le courant ?
+\rep{25pt}{$R_T$ augmente, donc le courant diminue (pour une même source).}
+\end{question}
+
+\begin{reponses}
+\item $60\ \Omega$ ; $60\ \Omega$
+\item $20\ \Omega$ ; $0{,}60$ A ; $3{,}0$ V ; $9{,}0$ V
+\item a) $3{,}0$ V \ b) $12\ \Omega$ \ c) Tout s'éteint
+\item $1{,}5$ A ; $6{,}0$ V ; $9{,}0$ V ; $6{,}0\ \Omega$
+\item $R_T\uparrow$, $I\downarrow$
+\end{reponses}
+\end{document}

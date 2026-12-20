@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{La résistance et la loi d'Ohm}\typedoc{Devoir}\credit{François Dicaire}
+\begin{document}
+
+\begin{question}Une sécheuse branchée sur $230$ V contient un élément chauffant de $9{,}2\ \Omega$. Quel courant la traverse ?
+\rep{25pt}{$I=\dfrac{230}{9{,}2}=25$ A}
+\end{question}
+
+\begin{question}Quelle différence de potentiel faut-il pour produire un courant de $8{,}0$ A dans une charge de $64\ \Omega$ ?
+\rep{25pt}{$\Delta V=8{,}0(64)\approx5{,}1\times10^2$ V}
+\end{question}
+
+\begin{question}Un élève mesure la tension et le courant d'une résistance inconnue. Trace le graphique et détermine la résistance à partir de la pente.
+\begin{center}\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$\Delta V$ (V) & $0$ & $3{,}0$ & $6{,}0$ & $9{,}0$ & $12{,}0$\\\hline
+$I$ (A) & $0$ & $0{,}061$ & $0{,}118$ & $0{,}182$ & $0{,}240$\\\hline
+\end{tabular}\end{center}
+\grillegraphe{width=0.55\linewidth,height=4.6cm,xmin=0,xmax=0.26,ymin=0,ymax=13,xtick={0,0.05,...,0.25},ytick={0,2,...,12},xlabel={$I$ (A)},ylabel={$\Delta V$ (V)},xticklabel style={/pgf/number format/fixed}}{%
+\addplot[reponse,thick,domain=0:0.25] {50*x};
+\pointrep{(0.061,3)}\pointrep{(0.118,6)}\pointrep{(0.182,9)}\pointrep{(0.240,12)}}
+\rep{25pt}{Pente $=\dfrac{12{,}0-0}{0{,}240-0}=50\ \Omega$}
+\end{question}
+
+\begin{question}Pour une même tension, que devient le courant si la résistance double ? Si elle est divisée par 3 ?
+\rep{25pt}{Le courant est divisé par 2 ; il est multiplié par 3.}
+\end{question}
+
+\begin{question}La résistance du filament d'une ampoule froide est de $15\ \Omega$ ; quand elle brille, elle est de $144\ \Omega$. Sous $120$ V, compare le courant au moment où on allume l'ampoule et lorsqu'elle brille. Pourquoi les ampoules grillent-elles souvent à l'allumage ?
+\rep{45pt}{Froide : $I=\dfrac{120}{15}=8{,}0$ A ; chaude : $\dfrac{120}{144}\approx0{,}83$ A. À l'allumage, le courant est presque 10 fois plus grand, ce qui chauffe brusquement le filament.}
+\end{question}
+
+\begin{reponses}
+\item $25$ A
+\item $5{,}1\times10^2$ V
+\item $50\ \Omega$
+\item $\div2$ ; $\times3$
+\item $8{,}0$ A ; $0{,}83$ A
+\end{reponses}
+\end{document}
